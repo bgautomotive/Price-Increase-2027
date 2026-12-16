@@ -1,0 +1,1088 @@
+09:21:10  WARNING  Row 47 DIN057 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 54 MOT010 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 55 AZIM00 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 60 GOR001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 61 UCL001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 73 AZIM01 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 76 SCC001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 82 KAL001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 100 SAN002 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 103 ZAP001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 106 COM006 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 110 GOT001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 112 RSF001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 115 KAP001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 125 ARA005 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 134 IMP004 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 141 KAY001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 142 BUB001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 143 SIN001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 151 ECR001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 154 KIZ001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 159 CHE001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 162 RAE001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 167 ISM001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 171 BEO001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 180 SPC001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 184 LAN002 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 185 SEV002 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 188 MES001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 194 FVC001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 196 ECR002 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 200 PZI002 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 205 STC001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 213 CPR001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 214 ECR003 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 215 DNY001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 229 EFE001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 242 PAM001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 243 LCV001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 245 ACR001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 246 CTR001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 248 COD001 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 251 EUR005 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 255 EMF002 is Ready but has no Price File. Skipped.
+09:21:10  WARNING  Row 267 MRA002 is Ready but has no Price File. Skipped.
+09:21:10  INFO     Found 146 row(s) with Ready = Y and no Date Sent.
+09:21:10  INFO     Sending from stoneli@bgautomotive.co.uk.
+09:21:10  INFO     Row 14 CCA001 (Centrauto Componentes Auto, Lda): sending Iberia T1 January 2027.xlsx as CCA001 January 2027.xlsx to salomeluzio@centrauto.pt
+09:21:11  INFO     Row 14 CCA001: Date Sent set to 08/12/2026.
+09:21:12  INFO     Saved child copy CCA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:12  INFO     Iberia T1 January 2027.xlsx is still used by 8 account(s) with no Date Sent (SOF001, DRI001, FIM001, COS001, AZU001, AUT009, AZU005, AZU006). Left it in Ready to send.
+09:21:12  INFO     Row 17 SOF001 (Sofrapa): sending Iberia T1 January 2027.xlsx as SOF001 January 2027.xlsx to jorge.Assuncao@sofrapa.pt
+09:21:14  INFO     Row 17 SOF001: Date Sent set to 08/12/2026.
+09:21:14  INFO     Saved child copy SOF001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:14  INFO     Iberia T1 January 2027.xlsx is still used by 7 account(s) with no Date Sent (DRI001, FIM001, COS001, AZU001, AUT009, AZU005, AZU006). Left it in Ready to send.
+09:21:14  INFO     Row 36 DRI001 (DRIVE 360  LDA  SMDF): sending Iberia T1 January 2027.xlsx as DRI001 January 2027.xlsx to jose.peralta@createbusiness.pt
+09:21:16  INFO     Row 36 DRI001: Date Sent set to 08/12/2026.
+09:21:17  INFO     Saved child copy DRI001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:17  INFO     Iberia T1 January 2027.xlsx is still used by 6 account(s) with no Date Sent (FIM001, COS001, AZU001, AUT009, AZU005, AZU006). Left it in Ready to send.
+09:21:17  INFO     Row 43 FIM001 (FIMAG BRA,Importacao & Comercio de Acessorios): sending Iberia T1 January 2027.xlsx as FIM001 January 2027.xlsx to filipe.souto@fimag.pt
+09:21:18  INFO     Row 43 FIM001: Date Sent set to 08/12/2026.
+09:21:19  INFO     Saved child copy FIM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:19  INFO     Iberia T1 January 2027.xlsx is still used by 5 account(s) with no Date Sent (COS001, AZU001, AUT009, AZU005, AZU006). Left it in Ready to send.
+09:21:19  INFO     Row 44 COS001 (COSIMPOR, Importacao e Comercio Automovel,Lda): sending Iberia T1 January 2027.xlsx as COS001 January 2027.xlsx to patricia.pinto@cosimpor.pt
+09:21:20  INFO     Row 44 COS001: Date Sent set to 08/12/2026.
+09:21:21  INFO     Saved child copy COS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:21  INFO     Iberia T1 January 2027.xlsx is still used by 4 account(s) with no Date Sent (AZU001, AUT009, AZU005, AZU006). Left it in Ready to send.
+09:21:21  INFO     Row 129 AUT009 (AUTO DELTA - COMÉRCIO DE PEÇAS, ACCESSÓRIOS E): sending Iberia T1 January 2027.xlsx as AUT009 January 2027.xlsx to almerindo@autodelta.pt
+09:21:22  INFO     Row 129 AUT009: Date Sent set to 08/12/2026.
+09:21:23  INFO     Saved child copy AUT009 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:23  INFO     Iberia T1 January 2027.xlsx is still used by 3 account(s) with no Date Sent (AZU001, AZU005, AZU006). Left it in Ready to send.
+09:21:23  INFO     Row 42 ASE001 (ASER AFTERMARKET AUTOMOTIVE SA): sending Iberia T2 January 2027.xlsx as ASE001 January 2027.xlsx to paula.aranalde@aserautomotive.com
+09:21:24  INFO     Row 42 ASE001: Date Sent set to 08/12/2026.
+09:21:25  INFO     Saved child copy ASE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:25  INFO     Iberia T2 January 2027.xlsx is still used by 7 account(s) with no Date Sent (MIG001, XAT001, DIS001, SRY001, LOP001, SAL005, REC005). Left it in Ready to send.
+09:21:25  INFO     Row 45 ACA001 (Autopecas Cab – Acessorios e Lubrificantes, L): sending Iberia T3 January 2027.xlsx as ACA001 January 2027.xlsx to andre.cruz@autopecas-cab.pt
+09:21:26  INFO     Row 45 ACA001: Date Sent set to 08/12/2026.
+09:21:29  INFO     Saved child copy ACA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:29  INFO     Iberia T3 January 2027.xlsx is still used by 21 account(s) with no Date Sent (AVS001, GAI001, PHA002, MEN002, FCA001, GLO004, ORC001, ASY002, TUR001, XAC001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, AFA001, REA002, DIE001, EAS001). Left it in Ready to send.
+09:21:29  INFO     Row 65 AVS001 (A.VIEIRA, S.A.): sending Iberia T3 January 2027.xlsx as AVS001 January 2027.xlsx to angelocoelho@avieirasa.pt
+09:21:32  INFO     Row 65 AVS001: Date Sent set to 08/12/2026.
+09:21:32  INFO     Saved child copy AVS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:32  INFO     Iberia T3 January 2027.xlsx is still used by 20 account(s) with no Date Sent (GAI001, PHA002, MEN002, FCA001, GLO004, ORC001, ASY002, TUR001, XAC001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, AFA001, REA002, DIE001, EAS001). Left it in Ready to send.
+09:21:32  INFO     Row 71 GAI001 (GAIAFORR): sending Iberia T3 January 2027.xlsx as GAI001 January 2027.xlsx to fernandocosta@gaiafor.com
+09:21:34  INFO     Row 71 GAI001: Date Sent set to 08/12/2026.
+09:21:35  INFO     Saved child copy GAI001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:35  INFO     Iberia T3 January 2027.xlsx is still used by 19 account(s) with no Date Sent (PHA002, MEN002, FCA001, GLO004, ORC001, ASY002, TUR001, XAC001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, AFA001, REA002, DIE001, EAS001). Left it in Ready to send.
+09:21:35  INFO     Row 78 PHA002 (PHAARMPEÇAS): sending Iberia T3 January 2027.xlsx as PHA002 January 2027.xlsx to joaominhoto@phaarmpecas.pt
+09:21:37  INFO     Row 78 PHA002: Date Sent set to 08/12/2026.
+09:21:38  INFO     Saved child copy PHA002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:38  INFO     Iberia T3 January 2027.xlsx is still used by 18 account(s) with no Date Sent (MEN002, FCA001, GLO004, ORC001, ASY002, TUR001, XAC001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, AFA001, REA002, DIE001, EAS001). Left it in Ready to send.
+09:21:38  INFO     Row 89 MEN002 (Menapeças SA): sending Iberia T3 January 2027.xlsx as MEN002 January 2027.xlsx to leandroxavier@menapecas.com
+09:21:39  INFO     Row 89 MEN002: Date Sent set to 08/12/2026.
+09:21:40  INFO     Saved child copy MEN002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:40  INFO     Iberia T3 January 2027.xlsx is still used by 17 account(s) with no Date Sent (FCA001, GLO004, ORC001, ASY002, TUR001, XAC001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, AFA001, REA002, DIE001, EAS001). Left it in Ready to send.
+09:21:40  INFO     Row 97 FCA001 (Fica Lda): sending Iberia T3 January 2027.xlsx as FCA001 January 2027.xlsx to geral@fica.com.pt
+09:21:41  INFO     Row 97 FCA001: Date Sent set to 08/12/2026.
+09:21:42  INFO     Saved child copy FCA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:42  INFO     Iberia T3 January 2027.xlsx is still used by 16 account(s) with no Date Sent (GLO004, ORC001, ASY002, TUR001, XAC001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, AFA001, REA002, DIE001, EAS001). Left it in Ready to send.
+09:21:42  INFO     Row 139 XAC001 (X-ACTION, LDA.): sending Iberia T3 January 2027.xlsx as XAC001 January 2027.xlsx to filipe@x-action.pt
+09:21:43  INFO     Row 139 XAC001: Date Sent set to 08/12/2026.
+09:21:44  INFO     Saved child copy XAC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:44  INFO     Iberia T3 January 2027.xlsx is still used by 15 account(s) with no Date Sent (GLO004, ORC001, ASY002, TUR001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, AFA001, REA002, DIE001, EAS001). Left it in Ready to send.
+09:21:44  INFO     Row 208 AFA001 (Auto Fornecedora Acessorios Lda): sending Iberia T3 January 2027.xlsx as AFA001 January 2027.xlsx to filipebarradasautofornecedora@gmail.com
+09:21:46  INFO     Row 208 AFA001: Date Sent set to 08/12/2026.
+09:21:47  INFO     Saved child copy AFA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:47  INFO     Iberia T3 January 2027.xlsx is still used by 14 account(s) with no Date Sent (GLO004, ORC001, ASY002, TUR001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, REA002, DIE001, EAS001). Left it in Ready to send.
+09:21:47  INFO     Row 228 REA002 (REALAUTO LDA): sending Iberia T3 January 2027.xlsx as REA002 January 2027.xlsx to rneves@ra-parts.com
+09:21:49  INFO     Row 228 REA002: Date Sent set to 08/12/2026.
+09:21:50  INFO     Saved child copy REA002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:21:50  INFO     Iberia T3 January 2027.xlsx is still used by 13 account(s) with no Date Sent (GLO004, ORC001, ASY002, TUR001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, DIE001, EAS001). Left it in Ready to send.
+09:21:50  INFO     Finished. Sent 16 email(s). Tracker rows stamped: 16.
+12:41:41  WARNING  Row 47 DIN057 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 54 MOT010 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 55 AZIM00 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 60 GOR001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 61 UCL001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 73 AZIM01 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 76 SCC001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 82 KAL001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 100 SAN002 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 103 ZAP001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 106 COM006 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 110 GOT001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 112 RSF001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 115 KAP001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 125 ARA005 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 134 IMP004 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 141 KAY001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 142 BUB001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 143 SIN001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 151 ECR001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 154 KIZ001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 159 CHE001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 162 RAE001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 167 ISM001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 171 BEO001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 180 SPC001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 184 LAN002 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 185 SEV002 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 188 MES001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 194 FVC001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 196 ECR002 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 200 PZI002 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 205 STC001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 213 CPR001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 214 ECR003 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 215 DNY001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 229 EFE001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 242 PAM001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 243 LCV001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 245 ACR001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 246 CTR001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 248 COD001 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 251 EUR005 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 255 EMF002 is Ready but has no Price File. Skipped.
+12:41:41  WARNING  Row 267 MRA002 is Ready but has no Price File. Skipped.
+12:41:41  INFO     Found 130 row(s) with Ready = Y and no Date Sent.
+12:41:41  INFO     Sending from kwestfield@bgautomotive.co.uk.
+12:41:41  INFO     Row 79 MIG001 (Repuestos Miguel S.L): sending Iberia T2 January 2027.xlsx as MIG001 January 2027.xlsx to davidpereira@repuestosmiguel.com
+12:41:42  INFO     Row 79 MIG001: Date Sent set to 08/12/2026.
+12:41:43  INFO     Saved child copy MIG001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+12:41:43  INFO     Iberia T2 January 2027.xlsx is still used by 6 account(s) with no Date Sent (XAT001, DIS001, SRY001, LOP001, SAL005, REC005). Left it in Ready to send.
+12:41:43  INFO     Row 84 XAT001 (RECAUTO XATIVA S.L.): sending Iberia T2 January 2027.xlsx as XAT001 January 2027.xlsx to pedro@recautoxativa.com
+12:41:45  INFO     Row 84 XAT001: Date Sent set to 08/12/2026.
+12:41:45  INFO     Saved child copy XAT001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+12:41:45  INFO     Iberia T2 January 2027.xlsx is still used by 5 account(s) with no Date Sent (DIS001, SRY001, LOP001, SAL005, REC005). Left it in Ready to send.
+12:41:45  INFO     Row 108 DIS001 (DISTRIBUCIONES Y RECAMBIOS 4TM SLU): sending Iberia T2 January 2027.xlsx as DIS001 January 2027.xlsx to info@4tmotor.com
+12:41:47  INFO     Row 108 DIS001: Date Sent set to 08/12/2026.
+12:41:47  INFO     Saved child copy DIS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+12:41:47  INFO     Iberia T2 January 2027.xlsx is still used by 4 account(s) with no Date Sent (SRY001, LOP001, SAL005, REC005). Left it in Ready to send.
+12:41:47  INFO     Row 149 SRY001 (SUREYA, S.L.U. ( VIGO )): sending Iberia T2 January 2027.xlsx as SRY001 January 2027.xlsx to compras@sureya.es
+12:41:49  INFO     Row 149 SRY001: Date Sent set to 08/12/2026.
+12:41:49  INFO     Saved child copy SRY001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+12:41:49  INFO     Iberia T2 January 2027.xlsx is still used by 3 account(s) with no Date Sent (LOP001, SAL005, REC005). Left it in Ready to send.
+12:41:49  INFO     Row 164 LOP001 (RECAMBIOS LOPEZ SA): sending Iberia T2 January 2027.xlsx as LOP001 January 2027.xlsx to administracion@recambios-lopez.com
+12:41:51  INFO     Row 164 LOP001: Date Sent set to 08/12/2026.
+12:41:51  INFO     Saved child copy LOP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+12:41:51  INFO     Iberia T2 January 2027.xlsx is still used by 2 account(s) with no Date Sent (SAL005, REC005). Left it in Ready to send.
+12:41:51  INFO     Row 169 SAL005 (DIRECAR SALAMANCA  SA): sending Iberia T2 January 2027.xlsx as SAL005 January 2027.xlsx to direcar@direcarsalamanca.com
+12:41:53  INFO     Row 169 SAL005: Date Sent set to 08/12/2026.
+12:41:53  INFO     Saved child copy SAL005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+12:41:53  INFO     Iberia T2 January 2027.xlsx is still used by 1 account(s) with no Date Sent (REC005). Left it in Ready to send.
+12:41:53  INFO     Row 198 REC005 (AUTO RECAMBIOS MIGUEL SA): sending Iberia T2 January 2027.xlsx as REC005 January 2027.xlsx to compras@autorrecambiosmiguel.com
+12:41:55  INFO     Row 198 REC005: Date Sent set to 08/12/2026.
+12:41:55  INFO     Saved child copy REC005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+12:41:55  INFO     Moved Iberia T2 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+12:41:55  INFO     Finished. Sent 7 email(s). Tracker rows stamped: 7.
+09:54:31  WARNING  Row 73 AZIM01 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 76 SCC001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 100 SAN002 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 103 ZAP001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 106 COM006 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 112 RSF001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 115 KAP001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 125 ARA005 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 134 IMP004 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 142 BUB001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 151 ECR001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 159 CHE001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 162 RAE001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 180 SPC001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 184 LAN002 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 194 FVC001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 196 ECR002 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 200 PZI002 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 205 STC001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 213 CPR001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 214 ECR003 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 215 DNY001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 242 PAM001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 243 LCV001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 246 CTR001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 248 COD001 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 251 EUR005 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 255 EMF002 is Ready but has no Price File. Skipped.
+09:54:31  WARNING  Row 267 MRA002 is Ready but has no Price File. Skipped.
+09:54:31  INFO     Found 139 row(s) with Ready = Y and no Date Sent.
+09:54:31  INFO     Sending from kwestfield@bgautomotive.co.uk.
+09:54:31  INFO     Row 5 ESO001 (ESO-AUTOTECHNICS LLC Kiev): sending ESO January 2027.xlsx as ESO001 January 2027.xlsx to Oleksii.Volyk@autotechnics.ua
+09:54:33  INFO     Row 5 ESO001: Date Sent set to 09/12/2026.
+09:54:33  INFO     Saved child copy ESO001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:33  INFO     Moved ESO January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:33  INFO     Row 6 BAR003 (Bardi Auto): sending Bardi January 2027.xlsx as BAR003 January 2027.xlsx to import2@bardiauto.hu
+09:54:35  INFO     Row 6 BAR003: Date Sent set to 09/12/2026.
+09:54:36  INFO     Saved child copy BAR003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:36  INFO     Bardi January 2027.xlsx is still used by 1 account(s) with no Date Sent (BAR011). Left it in Ready to send.
+09:54:36  INFO     Row 8 AUP003 (AUTO-PARTNER GDANSK SP Z OO): sending GA Poland January 2027.xlsx as AUP003 January 2027.xlsx to wojciech.jaroslawski@autopartner.pl
+09:54:37  INFO     Row 8 AUP003: Date Sent set to 09/12/2026.
+09:54:37  INFO     Saved child copy AUP003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:38  INFO     GA Poland January 2027.xlsx is still used by 2 account(s) with no Date Sent (MOT022, ROD001). Left it in Ready to send.
+09:54:38  INFO     Row 10 MOT022 (MOTOROL AUTOMOTIVE): sending GA Poland January 2027.xlsx as MOT022 January 2027.xlsx to mateusz.szafraniec@motorol.pl
+09:54:39  INFO     Row 10 MOT022: Date Sent set to 09/12/2026.
+09:54:39  INFO     Saved child copy MOT022 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:40  INFO     GA Poland January 2027.xlsx is still used by 1 account(s) with no Date Sent (ROD001). Left it in Ready to send.
+09:54:40  INFO     Row 12 BAR011 (Bardi Auto S.R.L.): sending Bardi January 2027.xlsx as BAR011 January 2027.xlsx to orders@bardiauto.ro
+09:54:41  INFO     Row 12 BAR011: Date Sent set to 09/12/2026.
+09:54:41  INFO     Saved child copy BAR011 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:42  INFO     Moved Bardi January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:42  INFO     Row 13 BRO002 (Broman Logistics Oy): sending BRO002 January 2027.xlsx as BRO002 January 2027.xlsx to valtteri.hentila@bromangroup.fi
+09:54:43  INFO     Row 13 BRO002: Date Sent set to 09/12/2026.
+09:54:44  INFO     Saved child copy BRO002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:44  WARNING  BRO002 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:54:44  INFO     Row 15 AVD001 (Advanced Distribution LLC,): sending AVD January 2027.xlsx as AVD001 January 2027.xlsx to v.ogirchuk@avdtrade.com.ua
+09:54:45  INFO     Row 15 AVD001: Date Sent set to 09/12/2026.
+09:54:46  INFO     Saved child copy AVD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:46  INFO     Moved AVD January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:46  INFO     Row 16 WIL003 (Wilmink B.V.): sending Wilmink January 2027.xlsx as WIL003 January 2027.xlsx to frank.vuurboom@wilminkgroup.com
+09:54:47  INFO     Row 16 WIL003: Date Sent set to 09/12/2026.
+09:54:48  INFO     Saved child copy WIL003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:48  INFO     Moved Wilmink January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:48  INFO     Row 18 CDA001 (CDAL): sending GPI Price File January 2027.xlsx as CDA001 January 2027.xlsx to o.maretti@cdal-lyon.com
+09:54:49  INFO     Row 18 CDA001: Date Sent set to 09/12/2026.
+09:54:50  INFO     Saved child copy CDA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:50  INFO     GPI Price File January 2027.xlsx is still used by 4 account(s) with no Date Sent (MET002, CDA002, ALT002, CEN002). Left it in Ready to send.
+09:54:50  INFO     Row 19 ACC003 (Aktieselskabet Carl Christensen): sending ACC003 January 2027.xlsx as ACC003 January 2027.xlsx to kha@CAC.DK
+09:54:51  INFO     Row 19 ACC003: Date Sent set to 09/12/2026.
+09:54:52  INFO     Saved child copy ACC003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:52  WARNING  ACC003 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:54:52  INFO     Row 20 UAB001 (UAB Golsta): sending NE T2 January 2027.xlsx as UAB001 January 2027.xlsx to nstasiuk@golsta.lt
+09:54:53  INFO     Row 20 UAB001: Date Sent set to 09/12/2026.
+09:54:54  INFO     Saved child copy UAB001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:54  INFO     NE T2 January 2027.xlsx is still used by 7 account(s) with no Date Sent (OOA001, ADS003, BRO001, EOL001, PPS002, ORI001, ADB001). Left it in Ready to send.
+09:54:54  INFO     Row 21 APE006 (APE MOTORS SIA): sending APE006 January 2027.xlsx as APE006 January 2027.xlsx to andris.kikulis@apemotors.lv
+09:54:55  INFO     Row 21 APE006: Date Sent set to 09/12/2026.
+09:54:56  INFO     Saved child copy APE006 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:56  WARNING  APE006 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:54:56  INFO     Row 25 IAP002 (IAP SRL): sending SE T1 January 2027.xlsx as IAP002 January 2027.xlsx to michelesgambelluri@iap-bo.it
+09:54:57  INFO     Row 25 IAP002: Date Sent set to 09/12/2026.
+09:54:58  INFO     Saved child copy IAP002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:54:58  INFO     SE T1 January 2027.xlsx is still used by 2 account(s) with no Date Sent (LIA001, IAP001). Left it in Ready to send.
+09:54:58  INFO     Row 26 LIA001 (LIAKOPOULOS COMMERCIAL & INDUSTRIAL SA): sending SE T1 January 2027.xlsx as LIA001 January 2027.xlsx to mkarnesis@liakopoulosae.gr
+09:54:59  INFO     Row 26 LIA001: Date Sent set to 09/12/2026.
+09:55:00  INFO     Saved child copy LIA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:00  INFO     SE T1 January 2027.xlsx is still used by 1 account(s) with no Date Sent (IAP001). Left it in Ready to send.
+09:55:00  INFO     Row 28 IAP001 (IAPONIKI S.A.): sending SE T1 January 2027.xlsx as IAP001 January 2027.xlsx to e.kounenakis@iaponiki.gr
+09:55:01  INFO     Row 28 IAP001: Date Sent set to 09/12/2026.
+09:55:02  INFO     Saved child copy IAP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:02  INFO     Moved SE T1 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:02  INFO     Row 29 ADP001 (AD Partner SK&CZ): sending ADP001 January 2027.xlsx as ADP001 January 2027.xlsx to lucie.erbenova@adpartner.cz
+09:55:04  INFO     Row 29 ADP001: Date Sent set to 09/12/2026.
+09:55:04  INFO     Saved child copy ADP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:04  WARNING  ADP001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:55:04  INFO     Row 31 AUP004 (Autopjese Partner Sh.p.k. - KOSOVO): sending Balkans T1 January 2027.xlsx as AUP004 January 2027.xlsx to arianit.kabashi@autopjesepartner.com
+09:55:06  INFO     Row 31 AUP004: Date Sent set to 09/12/2026.
+09:55:06  INFO     Saved child copy AUP004 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:06  INFO     Balkans T1 January 2027.xlsx is still used by 3 account(s) with no Date Sent (AUP002, AUP006, EUR003). Left it in Ready to send.
+09:55:06  INFO     Row 34 DEL002 (Delmax d.o.o.): sending Delmax January 2027.xlsx as DEL002 January 2027.xlsx to milena.sarenac@delmax.rs
+09:55:07  INFO     Row 34 DEL002: Date Sent set to 09/12/2026.
+09:55:08  INFO     Saved child copy DEL002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:08  INFO     Moved Delmax January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:08  INFO     Row 37 CDM002 (COMERCIAL DEL MOTOR, S.A.): sending Comercial Del Motor January 2027.xlsx as CDM002 January 2027.xlsx to carlos.cordero@comercialdelmotor.com
+09:55:10  INFO     Row 37 CDM002: Date Sent set to 09/12/2026.
+09:55:10  INFO     Saved child copy CDM002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:10  INFO     Moved Comercial Del Motor January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:11  INFO     Row 38 CER001 (CER MOTOR SP. Z O.O.): sending CER January 2027.xlsx as CER001 January 2027.xlsx to a.karpinska@cermotor.com.pl
+09:55:12  INFO     Row 38 CER001: Date Sent set to 09/12/2026.
+09:55:13  INFO     Saved child copy CER001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:13  INFO     Moved CER January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:13  INFO     Row 39 ALS002 (ALSTEZO SHA): sending Alstezo January 2027.xlsx as ALS002 January 2027.xlsx to denada.alstezosha@yahoo.com
+09:55:14  INFO     Row 39 ALS002: Date Sent set to 09/12/2026.
+09:55:15  INFO     Saved child copy ALS002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:15  INFO     Moved Alstezo January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:15  INFO     Row 41 GBS001 (GBS SRL): sending GBS January 2027.xlsx as GBS001 January 2027.xlsx to mihail.nirean@gbs.md
+09:55:16  INFO     Row 41 GBS001: Date Sent set to 09/12/2026.
+09:55:17  INFO     Saved child copy GBS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:17  INFO     Moved GBS January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:17  INFO     Row 47 DIN057 (DINAMIK OTOMOTIV): sending DIN057 January 2027.xlsx as DIN057 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:55:18  INFO     Row 47 DIN057: Date Sent set to 09/12/2026.
+09:55:19  INFO     Saved child copy DIN057 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:19  WARNING  DIN057 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:55:19  INFO     Row 48 BPR001 (BPR CAR SERVICES): sending WE T2 January 2027.xlsx as BPR001 January 2027.xlsx to arnaud.b@bprcarservices.com
+09:55:20  INFO     Row 48 BPR001: Date Sent set to 09/12/2026.
+09:55:21  INFO     Saved child copy BPR001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:21  INFO     WE T2 January 2027.xlsx is still used by 3 account(s) with no Date Sent (ATE001, HIR001, BSA001). Left it in Ready to send.
+09:55:21  INFO     Row 50 NEX001 (NEXT AUTO doo): sending Next Auto January 2027.xlsx as NEX001 January 2027.xlsx to NIKOLA.VUKOVIC@NEXT-AUTO.ME
+09:55:22  INFO     Row 50 NEX001: Date Sent set to 09/12/2026.
+09:55:23  INFO     Saved child copy NEX001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:23  INFO     Moved Next Auto January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:23  INFO     Row 53 ETE001 (ETEX LTD): sending Cyprus January 2027.xlsx as ETE001 January 2027.xlsx to sotirious@etex.com.cy
+09:55:24  INFO     Row 53 ETE001: Date Sent set to 09/12/2026.
+09:55:25  INFO     Saved child copy ETE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:25  INFO     Cyprus January 2027.xlsx is still used by 3 account(s) with no Date Sent (ZET001, UAP001, BSD001). Left it in Ready to send.
+09:55:25  INFO     Row 54 MOT010 (Merkez Otomotiv Tic. A.S.): sending MOT010 January 2027.xlsx as MOT010 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:55:26  INFO     Row 54 MOT010: Date Sent set to 09/12/2026.
+09:55:27  INFO     Saved child copy MOT010 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:27  WARNING  MOT010 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:55:27  INFO     Row 55 AZIM00 (AZIM OTOMOTIV ITH. VE TIC. LTD. STI): sending AZIM00 January 2027.xlsx as AZIM00 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:55:28  INFO     Row 55 AZIM00: Date Sent set to 09/12/2026.
+09:55:29  INFO     Saved child copy AZIM00 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:29  WARNING  AZIM00 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:55:29  INFO     Row 57 MET002 (METROPOLE DEPOT): sending GPI Price File January 2027.xlsx as MET002 January 2027.xlsx to comptabilite@metropole-depot.com
+09:55:30  INFO     Row 57 MET002: Date Sent set to 09/12/2026.
+09:55:31  INFO     Saved child copy MET002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:31  INFO     GPI Price File January 2027.xlsx is still used by 3 account(s) with no Date Sent (CDA002, ALT002, CEN002). Left it in Ready to send.
+09:55:31  INFO     Row 59 OOA001 (Orum Oy Ab): sending NE T2 January 2027.xlsx as OOA001 January 2027.xlsx to jan.westerberg@orum.fi
+09:55:32  INFO     Row 59 OOA001: Date Sent set to 09/12/2026.
+09:55:33  INFO     Saved child copy OOA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:33  INFO     NE T2 January 2027.xlsx is still used by 6 account(s) with no Date Sent (ADS003, BRO001, EOL001, PPS002, ORI001, ADB001). Left it in Ready to send.
+09:55:33  INFO     Row 60 GOR001 (Göral Otomotiv tic. San. A.S.): sending GOR001 January 2027.xlsx as GOR001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:55:34  INFO     Row 60 GOR001: Date Sent set to 09/12/2026.
+09:55:35  INFO     Saved child copy GOR001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:35  WARNING  GOR001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:55:35  INFO     Row 61 UCL001 (UCLER OTO YEDEK PARCA ITHALAT VE TICARET LTD.): sending UCL001 January 2027.xlsx as UCL001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:55:37  INFO     Row 61 UCL001: Date Sent set to 09/12/2026.
+09:55:37  INFO     Saved child copy UCL001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:37  WARNING  UCL001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:55:37  INFO     Row 62 ATE001 (AUTOTEILE POST AG): sending WE T2 January 2027.xlsx as ATE001 January 2027.xlsx to kreuels@autoteile-post.de
+09:55:39  INFO     Row 62 ATE001: Date Sent set to 09/12/2026.
+09:55:40  INFO     Saved child copy ATE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:40  INFO     WE T2 January 2027.xlsx is still used by 2 account(s) with no Date Sent (HIR001, BSA001). Left it in Ready to send.
+09:55:40  INFO     Row 63 KMO001 (K Motorshop s.r.o.): sending KMO January 2027.xlsx as KMO001 January 2027.xlsx to laube@kmotorshop.com
+09:55:41  INFO     Row 63 KMO001: Date Sent set to 09/12/2026.
+09:55:42  INFO     Saved child copy KMO001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:42  INFO     Moved KMO January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:42  INFO     Row 69 CDA002 (CDAL SUD): sending GPI Price File January 2027.xlsx as CDA002 January 2027.xlsx to E.viot@cdal-lyon.com
+09:55:43  INFO     Row 69 CDA002: Date Sent set to 09/12/2026.
+09:55:44  INFO     Saved child copy CDA002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:44  INFO     GPI Price File January 2027.xlsx is still used by 2 account(s) with no Date Sent (ALT002, CEN002). Left it in Ready to send.
+09:55:44  INFO     Row 72 AUP002 (Autopjese Partner Sh.a - ALBANIA): sending Balkans T1 January 2027.xlsx as AUP002 January 2027.xlsx to arianit.kabashi@autopjesepartner.com
+09:55:45  INFO     Row 72 AUP002: Date Sent set to 09/12/2026.
+09:55:46  INFO     Saved child copy AUP002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:46  INFO     Balkans T1 January 2027.xlsx is still used by 2 account(s) with no Date Sent (AUP006, EUR003). Left it in Ready to send.
+09:55:46  INFO     Row 77 TRE001 (Trend Auto D.o.o.): sending Trend Auto Janauary 2027.xlsx as TRE001 January 2027.xlsx to trend.autobn@gmail.com
+09:55:47  INFO     Row 77 TRE001: Date Sent set to 09/12/2026.
+09:55:48  INFO     Saved child copy TRE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:48  INFO     Moved Trend Auto Janauary 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:48  INFO     Row 80 AUP006 (AUTOPJESE PARTNER DOOEL MACEDONIA): sending Balkans T1 January 2027.xlsx as AUP006 January 2027.xlsx to arianit.kabashi@autopjesepartner.com
+09:55:49  INFO     Row 80 AUP006: Date Sent set to 09/12/2026.
+09:55:50  INFO     Saved child copy AUP006 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:50  INFO     Balkans T1 January 2027.xlsx is still used by 1 account(s) with no Date Sent (EUR003). Left it in Ready to send.
+09:55:50  INFO     Row 82 KAL001 (KALE STANDART MOTORLU ARACLAR TIC. LTD.STI.): sending KAL001 January 2027.xlsx as KAL001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:55:51  INFO     Row 82 KAL001: Date Sent set to 09/12/2026.
+09:55:52  INFO     Saved child copy KAL001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:52  WARNING  KAL001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:55:52  INFO     Row 87 AZU001 (AZUR GLOBAL BUSINESS, S.L.): sending Iberia T1 January 2027.xlsx as AZU001 January 2027.xlsx to ARTURO@AZURGLOBAL.ES
+09:55:53  INFO     Row 87 AZU001: Date Sent set to 09/12/2026.
+09:55:54  INFO     Saved child copy AZU001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:54  INFO     Iberia T1 January 2027.xlsx is still used by 2 account(s) with no Date Sent (AZU005, AZU006). Left it in Ready to send.
+09:55:54  INFO     Row 88 PAV001 (PAVI QUEST ( RAGUES )): sending France T3 January 2027.xlsx as PAV001 January 2027.xlsx to cptafour2@ragues.fr
+09:55:55  INFO     Row 88 PAV001: Date Sent set to 09/12/2026.
+09:55:56  INFO     Saved child copy PAV001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:56  INFO     France T3 January 2027.xlsx is still used by 17 account(s) with no Date Sent (DEL006, ZAD001, MCD001, MOT023, FDS001, RON001, DPA001, PAS004, D2P001, AUP005, ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:55:56  INFO     Row 92 KAK001 (KAKNOS Auto Parts): sending SE T2 January 2027.xlsx as KAK001 January 2027.xlsx to opel@opelkaknos.gr
+09:55:57  INFO     Row 92 KAK001: Date Sent set to 09/12/2026.
+09:55:58  INFO     Saved child copy KAK001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:55:58  INFO     SE T2 January 2027.xlsx is still used by 7 account(s) with no Date Sent (PSC001, MSP001, AGR002, IAK001, CAM001, SSP001, TUT002). Left it in Ready to send.
+09:55:58  INFO     Row 94 KAT001 (Kris & Tom): sending Balkans T2 January 2027.xlsx as KAT001 January 2027.xlsx to zoran.trajceski@krisitom.com.mk, igor.trajcevski@krisitom.com.mk
+09:56:00  INFO     Row 94 KAT001: Date Sent set to 09/12/2026.
+09:56:00  INFO     Saved child copy KAT001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:00  INFO     Balkans T2 January 2027.xlsx is still used by 4 account(s) with no Date Sent (SEK002, DTU001, UAD001, BUS002). Left it in Ready to send.
+09:56:00  INFO     Row 96 DEL006 (DELESTREZ): sending France T3 January 2027.xlsx as DEL006 January 2027.xlsx to JTREBOUTE@GUEUDET.FR
+09:56:02  INFO     Row 96 DEL006: Date Sent set to 09/12/2026.
+09:56:03  INFO     Saved child copy DEL006 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:03  INFO     France T3 January 2027.xlsx is still used by 16 account(s) with no Date Sent (ZAD001, MCD001, MOT023, FDS001, RON001, DPA001, PAS004, D2P001, AUP005, ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:56:03  INFO     Row 98 ABV001 (AB varahlutir ehf): sending NE T3 January 2027.xlsx as ABV001 January 2027.xlsx to loftur@ab.is
+09:56:04  INFO     Row 98 ABV001: Date Sent set to 09/12/2026.
+09:56:05  INFO     Saved child copy ABV001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:05  INFO     NE T3 January 2027.xlsx is still used by 4 account(s) with no Date Sent (SSS001, JAS001, CYL004, DIE003). Left it in Ready to send.
+09:56:05  INFO     Row 101 ATO002 (ATOY AUTOMOTIVE SWEDEN AB): sending NE T1 January 2027.xlsx as ATO002 January 2027.xlsx to henrik.hallerstrom@atoygroup.com
+09:56:06  INFO     Row 101 ATO002: Date Sent set to 09/12/2026.
+09:56:07  INFO     Saved child copy ATO002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:07  INFO     NE T1 January 2027.xlsx is still used by 1 account(s) with no Date Sent (FTZ001). Left it in Ready to send.
+09:56:07  INFO     Row 102 PSC001 (PASCOLI SPA): sending SE T2 January 2027.xlsx as PSC001 January 2027.xlsx to alessandro.ferrari@pascolibus.com
+09:56:08  INFO     Row 102 PSC001: Date Sent set to 09/12/2026.
+09:56:09  INFO     Saved child copy PSC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:09  INFO     SE T2 January 2027.xlsx is still used by 6 account(s) with no Date Sent (MSP001, AGR002, IAK001, CAM001, SSP001, TUT002). Left it in Ready to send.
+09:56:09  INFO     Row 105 BGD001 (BG DIFFUSION INT): sending France T2 January 2027.xlsx as BGD001 January 2027.xlsx to nathalie@bgdiff.com
+09:56:10  INFO     Row 105 BGD001: Date Sent set to 09/12/2026.
+09:56:11  INFO     Saved child copy BGD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:11  INFO     Moved France T2 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:11  INFO     Row 107 HIR001 (Hirsch KFZ - Teile Import + Großhandels GmbH): sending WE T2 January 2027.xlsx as HIR001 January 2027.xlsx to dennis-schlesinger@hirsch-autoteile.de
+09:56:12  INFO     Row 107 HIR001: Date Sent set to 09/12/2026.
+09:56:13  INFO     Saved child copy HIR001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:13  INFO     WE T2 January 2027.xlsx is still used by 1 account(s) with no Date Sent (BSA001). Left it in Ready to send.
+09:56:13  INFO     Row 109 ZET001 (Z.E.T. MOTORS LTD): sending Cyprus January 2027.xlsx as ZET001 January 2027.xlsx to yiltanmuslu@hotmail.com
+09:56:14  INFO     Row 109 ZET001: Date Sent set to 09/12/2026.
+09:56:15  INFO     Saved child copy ZET001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:15  INFO     Cyprus January 2027.xlsx is still used by 2 account(s) with no Date Sent (UAP001, BSD001). Left it in Ready to send.
+09:56:15  INFO     Row 110 GOT001 (GAYE OTOMOTIV TICARET VE SANAYI AS.): sending GOT001 January 2027.xlsx as GOT001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:56:16  INFO     Row 110 GOT001: Date Sent set to 09/12/2026.
+09:56:17  INFO     Saved child copy GOT001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:17  WARNING  GOT001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:56:17  INFO     Row 111 ADS003 (AD Sverige AB): sending NE T2 January 2027.xlsx as ADS003 January 2027.xlsx to fakturaads@adbildelar.se
+09:56:18  INFO     Row 111 ADS003: Date Sent set to 09/12/2026.
+09:56:19  INFO     Saved child copy ADS003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:19  INFO     NE T2 January 2027.xlsx is still used by 5 account(s) with no Date Sent (BRO001, EOL001, PPS002, ORI001, ADB001). Left it in Ready to send.
+09:56:19  INFO     Row 114 SEK002 (Seker Auto Parts DOOEL): sending Balkans T2 January 2027.xlsx as SEK002 January 2027.xlsx to DimitarSeretov@sekerautoparts.mk
+09:56:20  INFO     Row 114 SEK002: Date Sent set to 09/12/2026.
+09:56:21  INFO     Saved child copy SEK002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:21  INFO     Balkans T2 January 2027.xlsx is still used by 3 account(s) with no Date Sent (DTU001, UAD001, BUS002). Left it in Ready to send.
+09:56:21  INFO     Row 116 ROD001 (RODON SPÓLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA): sending GA Poland January 2027.xlsx as ROD001 January 2027.xlsx to michal.loboda@rodon.pl
+09:56:22  INFO     Row 116 ROD001: Date Sent set to 09/12/2026.
+09:56:23  INFO     Saved child copy ROD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:23  INFO     Moved GA Poland January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:23  INFO     Row 117 GLO004 (GLOBE EXPORT SL): sending Iberia T3 January 2027.xlsx as GLO004 January 2027.xlsx to angel@globexport.es
+09:56:25  INFO     Row 117 GLO004: Date Sent set to 09/12/2026.
+09:56:25  INFO     Saved child copy GLO004 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:25  INFO     Iberia T3 January 2027.xlsx is still used by 12 account(s) with no Date Sent (ORC001, ASY002, TUR001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, DIE001, EAS001). Left it in Ready to send.
+09:56:25  INFO     Row 118 DTU001 (DTU PANA DOOEL export-import): sending Balkans T2 January 2027.xlsx as DTU001 January 2027.xlsx to panadooel@t.mk
+09:56:27  INFO     Row 118 DTU001: Date Sent set to 09/12/2026.
+09:56:27  INFO     Saved child copy DTU001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:27  INFO     Balkans T2 January 2027.xlsx is still used by 2 account(s) with no Date Sent (UAD001, BUS002). Left it in Ready to send.
+09:56:27  INFO     Row 119 ORC001 (ORCOPEÇAS LDA): sending Iberia T3 January 2027.xlsx as ORC001 January 2027.xlsx to tiagocolaco@orcopecas.pt
+09:56:29  INFO     Row 119 ORC001: Date Sent set to 09/12/2026.
+09:56:29  INFO     Saved child copy ORC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:30  INFO     Iberia T3 January 2027.xlsx is still used by 11 account(s) with no Date Sent (ASY002, TUR001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, DIE001, EAS001). Left it in Ready to send.
+09:56:30  INFO     Row 120 PHA001 (PHAETON): sending PHA001 January 2027.xlsx as PHA001 January 2027.xlsx to msv@vega-auto.com
+09:56:31  INFO     Row 120 PHA001: Date Sent set to 09/12/2026.
+09:56:32  INFO     Saved child copy PHA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:32  WARNING  PHA001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:56:32  INFO     Row 121 ZAD001 (ZANAUTO DIFFUSION): sending France T3 January 2027.xlsx as ZAD001 January 2027.xlsx to commercial@zanauto.com
+09:56:33  INFO     Row 121 ZAD001: Date Sent set to 09/12/2026.
+09:56:34  INFO     Saved child copy ZAD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:34  INFO     France T3 January 2027.xlsx is still used by 15 account(s) with no Date Sent (MCD001, MOT023, FDS001, RON001, DPA001, PAS004, D2P001, AUP005, ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:56:34  INFO     Row 122 ALT002 (SAS ALTONE TOULOUSE): sending GPI Price File January 2027.xlsx as ALT002 January 2027.xlsx to contact@altone.fr
+09:56:35  INFO     Row 122 ALT002: Date Sent set to 09/12/2026.
+09:56:36  INFO     Saved child copy ALT002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:36  INFO     GPI Price File January 2027.xlsx is still used by 1 account(s) with no Date Sent (CEN002). Left it in Ready to send.
+09:56:36  INFO     Row 123 ASY002 (ASYSUM SA): sending Iberia T3 January 2027.xlsx as ASY002 January 2027.xlsx to export@asysum.com
+09:56:37  INFO     Row 123 ASY002: Date Sent set to 09/12/2026.
+09:56:38  INFO     Saved child copy ASY002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:38  INFO     Iberia T3 January 2027.xlsx is still used by 10 account(s) with no Date Sent (TUR001, RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, DIE001, EAS001). Left it in Ready to send.
+09:56:38  INFO     Row 124 TUR001 (TU RECAMBIO): sending Iberia T3 January 2027.xlsx as TUR001 January 2027.xlsx to turecambioes@gmail.com
+09:56:39  INFO     Row 124 TUR001: Date Sent set to 09/12/2026.
+09:56:40  INFO     Saved child copy TUR001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:40  INFO     Iberia T3 January 2027.xlsx is still used by 9 account(s) with no Date Sent (RIM003, VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, DIE001, EAS001). Left it in Ready to send.
+09:56:40  INFO     Row 128 BRO001 (BRODRENES AUTODELE A/S): sending NE T2 January 2027.xlsx as BRO001 January 2027.xlsx to ah@brdr-autodele.dk
+09:56:41  INFO     Row 128 BRO001: Date Sent set to 09/12/2026.
+09:56:42  INFO     Saved child copy BRO001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:42  INFO     NE T2 January 2027.xlsx is still used by 4 account(s) with no Date Sent (EOL001, PPS002, ORI001, ADB001). Left it in Ready to send.
+09:56:42  INFO     Row 132 AZU005 (AZUR GLOBAL AUTOMOCION, S.L.U.): sending Iberia T1 January 2027.xlsx as AZU005 January 2027.xlsx to ARTURO@AZURGLOBAL.ES
+09:56:43  INFO     Row 132 AZU005: Date Sent set to 09/12/2026.
+09:56:44  INFO     Saved child copy AZU005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:44  INFO     Iberia T1 January 2027.xlsx is still used by 1 account(s) with no Date Sent (AZU006). Left it in Ready to send.
+09:56:44  INFO     Row 135 MCD001 (MECA DEPOT): sending France T3 January 2027.xlsx as MCD001 January 2027.xlsx to mecadepotfrance@gmail.com
+09:56:45  INFO     Row 135 MCD001: Date Sent set to 09/12/2026.
+09:56:46  INFO     Saved child copy MCD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:46  INFO     France T3 January 2027.xlsx is still used by 14 account(s) with no Date Sent (MOT023, FDS001, RON001, DPA001, PAS004, D2P001, AUP005, ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:56:46  INFO     Row 136 UAD001 (UNIVERZAL AUTO DOOEL): sending Balkans T2 January 2027.xlsx as UAD001 January 2027.xlsx to sumeja.alimani@univerzalauto.com
+09:56:47  INFO     Row 136 UAD001: Date Sent set to 09/12/2026.
+09:56:48  INFO     Saved child copy UAD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:48  INFO     Balkans T2 January 2027.xlsx is still used by 1 account(s) with no Date Sent (BUS002). Left it in Ready to send.
+09:56:48  INFO     Row 137 MOT023 (MOTOR INDUSTRY): sending France T3 January 2027.xlsx as MOT023 January 2027.xlsx to sebastien@motor-industry.com
+09:56:49  INFO     Row 137 MOT023: Date Sent set to 09/12/2026.
+09:56:50  INFO     Saved child copy MOT023 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:50  INFO     France T3 January 2027.xlsx is still used by 13 account(s) with no Date Sent (FDS001, RON001, DPA001, PAS004, D2P001, AUP005, ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:56:50  INFO     Row 141 KAY001 (KAYALAR OTO SAN.VE TIC.LTD.STI.): sending KAY001 January 2027.xlsx as KAY001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:56:51  INFO     Row 141 KAY001: Date Sent set to 09/12/2026.
+09:56:52  INFO     Saved child copy KAY001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:52  WARNING  KAY001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:56:52  INFO     Row 143 SIN001 (SINASI OTOMOTIV SAN. VE TIC. IHRACAT A.S.): sending SIN001 January 2027.xlsx as SIN001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:56:54  INFO     Row 143 SIN001: Date Sent set to 09/12/2026.
+09:56:54  INFO     Saved child copy SIN001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:54  WARNING  SIN001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:56:54  INFO     Row 144 E4X4 (WORLD OF PARTS SAS): sending WE T1 January 2027.xlsx as E4X4 January 2027.xlsx to achat@euro4x4parts.com
+09:56:56  INFO     Row 144 E4X4: Date Sent set to 09/12/2026.
+09:56:56  INFO     Saved child copy E4X4 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:56  INFO     WE T1 January 2027.xlsx is still used by 1 account(s) with no Date Sent (MEC002). Left it in Ready to send.
+09:56:56  INFO     Row 145 EUR003 (EURO 07JSCo): sending Balkans T1 January 2027.xlsx as EUR003 January 2027.xlsx to e.voinova@hq.euro07.bg
+09:56:58  INFO     Row 145 EUR003: Date Sent set to 09/12/2026.
+09:56:59  INFO     Saved child copy EUR003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:59  INFO     Moved Balkans T1 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:56:59  INFO     Row 146 MSP001 (Malliris Alexandros & Co EE): sending SE T2 January 2027.xlsx as MSP001 January 2027.xlsx to alex@malliris.gr
+09:57:00  INFO     Row 146 MSP001: Date Sent set to 09/12/2026.
+09:57:01  INFO     Saved child copy MSP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:01  INFO     SE T2 January 2027.xlsx is still used by 5 account(s) with no Date Sent (AGR002, IAK001, CAM001, SSP001, TUT002). Left it in Ready to send.
+09:57:01  INFO     Row 148 EOL001 (JSC EOLTAS): sending NE T2 January 2027.xlsx as EOL001 January 2027.xlsx to aistev@eoltas.lt
+09:57:02  INFO     Row 148 EOL001: Date Sent set to 09/12/2026.
+09:57:03  INFO     Saved child copy EOL001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:03  INFO     NE T2 January 2027.xlsx is still used by 3 account(s) with no Date Sent (PPS002, ORI001, ADB001). Left it in Ready to send.
+09:57:03  INFO     Row 150 MEC002 (MECATECHNIC SAS): sending WE T1 January 2027.xlsx as MEC002 January 2027.xlsx to acordonnier@mecatechnic.com
+09:57:04  INFO     Row 150 MEC002: Date Sent set to 09/12/2026.
+09:57:05  INFO     Saved child copy MEC002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:05  INFO     Moved WE T1 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:05  INFO     Row 154 KIZ001 (Kizilkaya Ith.Ihr.Mum.Tic.Ltd.Sti.): sending KIZ001 January 2027.xlsx as KIZ001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:57:06  INFO     Row 154 KIZ001: Date Sent set to 09/12/2026.
+09:57:07  INFO     Saved child copy KIZ001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:07  WARNING  KIZ001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:57:07  INFO     Row 155 FDS001 (FRANCE DETAILING SAS): sending France T3 January 2027.xlsx as FDS001 January 2027.xlsx to contact@france-detailing.com
+09:57:08  INFO     Row 155 FDS001: Date Sent set to 09/12/2026.
+09:57:09  INFO     Saved child copy FDS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:09  INFO     France T3 January 2027.xlsx is still used by 12 account(s) with no Date Sent (RON001, DPA001, PAS004, D2P001, AUP005, ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:57:09  INFO     Row 156 AGR002 (A.G.RASKOS SA): sending SE T2 January 2027.xlsx as AGR002 January 2027.xlsx to keconomou@raskos.gr
+09:57:10  INFO     Row 156 AGR002: Date Sent set to 09/12/2026.
+09:57:11  INFO     Saved child copy AGR002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:11  INFO     SE T2 January 2027.xlsx is still used by 4 account(s) with no Date Sent (IAK001, CAM001, SSP001, TUT002). Left it in Ready to send.
+09:57:11  INFO     Row 157 SSS001 (Sorlandets Sylinder Service AS): sending NE T3 January 2027.xlsx as SSS001 January 2027.xlsx to frank@sylinderservice.no
+09:57:12  INFO     Row 157 SSS001: Date Sent set to 09/12/2026.
+09:57:13  INFO     Saved child copy SSS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:13  INFO     NE T3 January 2027.xlsx is still used by 3 account(s) with no Date Sent (JAS001, CYL004, DIE003). Left it in Ready to send.
+09:57:13  INFO     Row 158 FTZ001 (FTZ Autodele & Værktøj A/S): sending NE T1 January 2027.xlsx as FTZ001 January 2027.xlsx to invoice@ftz.dk
+09:57:14  INFO     Row 158 FTZ001: Date Sent set to 09/12/2026.
+09:57:15  INFO     Saved child copy FTZ001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:15  INFO     Moved NE T1 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:15  INFO     Row 161 CEN002 (CENTRAL DEPOT SAS): sending GPI Price File January 2027.xlsx as CEN002 January 2027.xlsx to secretariat@centraldepot.fr
+09:57:16  INFO     Row 161 CEN002: Date Sent set to 09/12/2026.
+09:57:17  INFO     Saved child copy CEN002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:17  INFO     Moved GPI Price File January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:17  INFO     Row 163 RIM003 (RIMANELI SL): sending Iberia T3 January 2027.xlsx as RIM003 January 2027.xlsx to RIMANELI.SL@GMAIL.COM
+09:57:19  INFO     Row 163 RIM003: Date Sent set to 09/12/2026.
+09:57:19  INFO     Saved child copy RIM003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:19  INFO     Iberia T3 January 2027.xlsx is still used by 8 account(s) with no Date Sent (VAL001, ORY001, NAIR01, EXC003, LRF001, ARV001, DIE001, EAS001). Left it in Ready to send.
+09:57:19  INFO     Row 165 VAL001 (RECAMBIOS VALLADARES, S.L.): sending Iberia T3 January 2027.xlsx as VAL001 January 2027.xlsx to compras@recambiosvalladares.com
+09:57:21  INFO     Row 165 VAL001: Date Sent set to 09/12/2026.
+09:57:21  INFO     Saved child copy VAL001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:22  INFO     Iberia T3 January 2027.xlsx is still used by 7 account(s) with no Date Sent (ORY001, NAIR01, EXC003, LRF001, ARV001, DIE001, EAS001). Left it in Ready to send.
+09:57:22  INFO     Row 166 ORY001 (AUTOMOCION ORYX PARTS S.L.): sending Iberia T3 January 2027.xlsx as ORY001 January 2027.xlsx to compras@oryxparts.com
+09:57:23  INFO     Row 166 ORY001: Date Sent set to 09/12/2026.
+09:57:24  INFO     Saved child copy ORY001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:24  INFO     Iberia T3 January 2027.xlsx is still used by 6 account(s) with no Date Sent (NAIR01, EXC003, LRF001, ARV001, DIE001, EAS001). Left it in Ready to send.
+09:57:24  INFO     Row 167 ISM001 (Ismet Ozturk Ithalat ve Pazarlama Ltd. Sti): sending ISM001 January 2027.xlsx as ISM001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:57:25  INFO     Row 167 ISM001: Date Sent set to 09/12/2026.
+09:57:26  INFO     Saved child copy ISM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:26  WARNING  ISM001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:57:26  INFO     Row 168 RON001 (RONDEAU): sending France T3 January 2027.xlsx as RON001 January 2027.xlsx to mcesbron@rondeau.fr
+09:57:27  INFO     Row 168 RON001: Date Sent set to 09/12/2026.
+09:57:29  INFO     Saved child copy RON001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:29  INFO     France T3 January 2027.xlsx is still used by 11 account(s) with no Date Sent (DPA001, PAS004, D2P001, AUP005, ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:57:29  INFO     Row 170 DPA001 (DALENS PIECES AUTOS): sending France T3 January 2027.xlsx as DPA001 January 2027.xlsx to jerome@dalens.fr
+09:57:30  INFO     Row 170 DPA001: Date Sent set to 09/12/2026.
+09:57:31  INFO     Saved child copy DPA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:31  INFO     France T3 January 2027.xlsx is still used by 10 account(s) with no Date Sent (PAS004, D2P001, AUP005, ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:57:31  INFO     Row 171 BEO001 (BENZER OTOMOTIV - MUAZZEZ CAM): sending BEO001 January 2027.xlsx as BEO001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:57:33  INFO     Row 171 BEO001: Date Sent set to 09/12/2026.
+09:57:33  INFO     Saved child copy BEO001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:33  WARNING  BEO001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:57:33  INFO     Row 173 NAIR01 (NAIR PIECES): sending Iberia T3 January 2027.xlsx as NAIR01 January 2027.xlsx to transito00@hotmail.com
+09:57:35  INFO     Row 173 NAIR01: Date Sent set to 09/12/2026.
+09:57:36  INFO     Saved child copy NAIR01 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:36  INFO     Iberia T3 January 2027.xlsx is still used by 5 account(s) with no Date Sent (EXC003, LRF001, ARV001, DIE001, EAS001). Left it in Ready to send.
+09:57:36  INFO     Row 175 IAK001 (IAKOVIDIS SPARE PARTS IKE): sending SE T2 January 2027.xlsx as IAK001 January 2027.xlsx to info@iakovidis-ford.gr
+09:57:37  INFO     Row 175 IAK001: Date Sent set to 09/12/2026.
+09:57:38  INFO     Saved child copy IAK001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:38  INFO     SE T2 January 2027.xlsx is still used by 3 account(s) with no Date Sent (CAM001, SSP001, TUT002). Left it in Ready to send.
+09:57:38  INFO     Row 176 MS001 (MS MOTORSERVICE France SAS): sending MS001 January 2027.xlsx as MS001 January 2027.xlsx to comptafournisseur.msf@fr.rheinmetall.com
+09:57:39  INFO     Row 176 MS001: Date Sent set to 09/12/2026.
+09:57:40  INFO     Saved child copy MS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:40  WARNING  MS001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:57:40  INFO     Row 177 PAS004 (PIECE AUTO STORE): sending France T3 January 2027.xlsx as PAS004 January 2027.xlsx to piecesautostore33@gmail.com
+09:57:42  INFO     Row 177 PAS004: Date Sent set to 09/12/2026.
+09:57:42  INFO     Saved child copy PAS004 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:42  INFO     France T3 January 2027.xlsx is still used by 9 account(s) with no Date Sent (D2P001, AUP005, ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:57:42  INFO     Row 178 PPS002 (Professional Parts Sweden AB): sending NE T2 January 2027.xlsx as PPS002 January 2027.xlsx to finance@proparts.se
+09:57:44  INFO     Row 178 PPS002: Date Sent set to 09/12/2026.
+09:57:44  INFO     Saved child copy PPS002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:44  INFO     NE T2 January 2027.xlsx is still used by 2 account(s) with no Date Sent (ORI001, ADB001). Left it in Ready to send.
+09:57:44  INFO     Row 181 WISI01 (WILHELM SIEVERTS): sending WE T3 January 2027.xlsx as WISI01 January 2027.xlsx to gabi@wi-si.de
+09:57:46  INFO     Row 181 WISI01: Date Sent set to 09/12/2026.
+09:57:46  INFO     Saved child copy WISI01 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:46  INFO     WE T3 January 2027.xlsx is still used by 11 account(s) with no Date Sent (MOT014, VLA001, RAD001, GMC001, MWS001, TVH001, COE001, HOM001, KNE001, BHA001, HKT001). Left it in Ready to send.
+09:57:46  INFO     Row 183 EXC003 (EXCLUSIVAS BCN S.L.): sending Iberia T3 January 2027.xlsx as EXC003 January 2027.xlsx to pepe@exclusivasbcn.com
+09:57:48  INFO     Row 183 EXC003: Date Sent set to 09/12/2026.
+09:57:49  INFO     Saved child copy EXC003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:49  INFO     Iberia T3 January 2027.xlsx is still used by 4 account(s) with no Date Sent (LRF001, ARV001, DIE001, EAS001). Left it in Ready to send.
+09:57:49  INFO     Row 185 SEV002 (SEVGIN OTOMOTIV TUR.SAN.IC VE DIS TIC.LTD.STI): sending SEV002 January 2027.xlsx as SEV002 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:57:50  INFO     Row 185 SEV002: Date Sent set to 09/12/2026.
+09:57:51  INFO     Saved child copy SEV002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:51  WARNING  SEV002 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:57:51  INFO     Row 187 MOT014 (MOTOMOBIL GmbH): sending WE T3 January 2027.xlsx as MOT014 January 2027.xlsx to Ralf.Esser@motomobil.com
+09:57:52  INFO     Row 187 MOT014: Date Sent set to 09/12/2026.
+09:57:53  INFO     Saved child copy MOT014 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:53  INFO     WE T3 January 2027.xlsx is still used by 10 account(s) with no Date Sent (VLA001, RAD001, GMC001, MWS001, TVH001, COE001, HOM001, KNE001, BHA001, HKT001). Left it in Ready to send.
+09:57:53  INFO     Row 188 MES001 (Mest Otomotiv Ith. Ihr. Ve Paz. Ltd. Sti): sending MES001 January 2027.xlsx as MES001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:57:54  INFO     Row 188 MES001: Date Sent set to 09/12/2026.
+09:57:55  INFO     Saved child copy MES001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:55  WARNING  MES001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:57:55  INFO     Row 189 VLA001 (VanLeuken Workshop B.V): sending WE T3 January 2027.xlsx as VLA001 January 2027.xlsx to info@vanleukenautomotive.nl
+09:57:56  INFO     Row 189 VLA001: Date Sent set to 09/12/2026.
+09:57:57  INFO     Saved child copy VLA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:57  INFO     WE T3 January 2027.xlsx is still used by 9 account(s) with no Date Sent (RAD001, GMC001, MWS001, TVH001, COE001, HOM001, KNE001, BHA001, HKT001). Left it in Ready to send.
+09:57:57  INFO     Row 190 AZU006 (Azur Global MOTOR, S.L.U): sending Iberia T1 January 2027.xlsx as AZU006 January 2027.xlsx to l.ruiz@azurglobal.es
+09:57:59  INFO     Row 190 AZU006: Date Sent set to 09/12/2026.
+09:57:59  INFO     Saved child copy AZU006 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:59  INFO     Moved Iberia T1 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:57:59  INFO     Row 191 AUT020 (AUTOPARTS s.r.o): sending AUT020 January 2027.xlsx as AUT020 January 2027.xlsx to honza@autoparts.cz
+09:58:01  INFO     Row 191 AUT020: Date Sent set to 09/12/2026.
+09:58:01  INFO     Saved child copy AUT020 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:01  WARNING  AUT020 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:58:01  INFO     Row 193 JAS001 (JACOBS AUTO SUPPLY AS): sending NE T3 January 2027.xlsx as JAS001 January 2027.xlsx to invoice@auto-supply.no
+09:58:03  INFO     Row 193 JAS001: Date Sent set to 09/12/2026.
+09:58:03  INFO     Saved child copy JAS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:03  INFO     NE T3 January 2027.xlsx is still used by 2 account(s) with no Date Sent (CYL004, DIE003). Left it in Ready to send.
+09:58:03  INFO     Row 195 CAM001 (A.T.I. SUPPLIES LTD (B CAMILLERI AUTO PARTS)): sending SE T2 January 2027.xlsx as CAM001 January 2027.xlsx to accounts@atisupplies.com
+09:58:05  INFO     Row 195 CAM001: Date Sent set to 09/12/2026.
+09:58:05  INFO     Saved child copy CAM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:05  INFO     SE T2 January 2027.xlsx is still used by 2 account(s) with no Date Sent (SSP001, TUT002). Left it in Ready to send.
+09:58:05  INFO     Row 201 D2P001 (D2P France): sending France T3 January 2027.xlsx as D2P001 January 2027.xlsx to camille.cometto@d2p-france.fr
+09:58:07  INFO     Row 201 D2P001: Date Sent set to 09/12/2026.
+09:58:07  INFO     Saved child copy D2P001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:08  INFO     France T3 January 2027.xlsx is still used by 8 account(s) with no Date Sent (AUP005, ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:58:08  INFO     Row 202 LRF001 (LUIS RODRIGUEZ-FONOCAR S.L.): sending Iberia T3 January 2027.xlsx as LRF001 January 2027.xlsx to lurofonocar@gmail.com
+09:58:09  INFO     Row 202 LRF001: Date Sent set to 09/12/2026.
+09:58:10  INFO     Saved child copy LRF001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:10  INFO     Iberia T3 January 2027.xlsx is still used by 3 account(s) with no Date Sent (ARV001, DIE001, EAS001). Left it in Ready to send.
+09:58:10  INFO     Row 204 UAP001 (U&A PARTS AND OIL COMPANY LTD): sending Cyprus January 2027.xlsx as UAP001 January 2027.xlsx to utkanus@gmail.com
+09:58:11  INFO     Row 204 UAP001: Date Sent set to 09/12/2026.
+09:58:12  INFO     Saved child copy UAP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:12  INFO     Cyprus January 2027.xlsx is still used by 1 account(s) with no Date Sent (BSD001). Left it in Ready to send.
+09:58:12  INFO     Row 206 ORI001 (Hedin Parts and Logistics AB): sending NE T2 January 2027.xlsx as ORI001 January 2027.xlsx to Invoice.nykoping@orio.com
+09:58:13  INFO     Row 206 ORI001: Date Sent set to 09/12/2026.
+09:58:14  INFO     Saved child copy ORI001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:14  INFO     NE T2 January 2027.xlsx is still used by 1 account(s) with no Date Sent (ADB001). Left it in Ready to send.
+09:58:14  INFO     Row 207 ARV001 (AUTO REPUESTOS VINALOPO SL): sending Iberia T3 January 2027.xlsx as ARV001 January 2027.xlsx to info@autorepuestosvinalopo.com
+09:58:15  INFO     Row 207 ARV001: Date Sent set to 09/12/2026.
+09:58:16  INFO     Saved child copy ARV001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:16  INFO     Iberia T3 January 2027.xlsx is still used by 2 account(s) with no Date Sent (DIE001, EAS001). Left it in Ready to send.
+09:58:16  INFO     Row 209 RAD001 (R&D Car Parts B.V.): sending WE T3 January 2027.xlsx as RAD001 January 2027.xlsx to info@rendcarparts.nl
+09:58:17  INFO     Row 209 RAD001: Date Sent set to 09/12/2026.
+09:58:18  INFO     Saved child copy RAD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:18  INFO     WE T3 January 2027.xlsx is still used by 8 account(s) with no Date Sent (GMC001, MWS001, TVH001, COE001, HOM001, KNE001, BHA001, HKT001). Left it in Ready to send.
+09:58:18  INFO     Row 210 AUP005 (AUTO PIECES ATLANTIQUE CARMOINE): sending France T3 January 2027.xlsx as AUP005 January 2027.xlsx to caillon.annabelle@apa-carmoine.fr
+09:58:19  INFO     Row 210 AUP005: Date Sent set to 09/12/2026.
+09:58:20  INFO     Saved child copy AUP005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:20  INFO     France T3 January 2027.xlsx is still used by 7 account(s) with no Date Sent (ESS001, SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:58:20  INFO     Row 211 GMC001 (Gutersloher Motorencenter GmbH): sending WE T3 January 2027.xlsx as GMC001 January 2027.xlsx to mr@motorencenter.de
+09:58:21  INFO     Row 211 GMC001: Date Sent set to 09/12/2026.
+09:58:22  INFO     Saved child copy GMC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:22  INFO     WE T3 January 2027.xlsx is still used by 7 account(s) with no Date Sent (MWS001, TVH001, COE001, HOM001, KNE001, BHA001, HKT001). Left it in Ready to send.
+09:58:22  INFO     Row 212 ADB001 (AD BALTIC UAB): sending NE T2 January 2027.xlsx as ADB001 January 2027.xlsx to a.rudnikevich@adbaltic.lt
+09:58:23  INFO     Row 212 ADB001: Date Sent set to 09/12/2026.
+09:58:24  INFO     Saved child copy ADB001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:24  INFO     Moved NE T2 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:24  INFO     Row 216 ESS001 (ESSONNE PIECES AUTO): sending France T3 January 2027.xlsx as ESS001 January 2027.xlsx to essonnepiecesauto@orange.fr
+09:58:25  INFO     Row 216 ESS001: Date Sent set to 09/12/2026.
+09:58:26  INFO     Saved child copy ESS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:26  INFO     France T3 January 2027.xlsx is still used by 6 account(s) with no Date Sent (SHA001, PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:58:26  INFO     Row 217 BUS002 (Ardian Vokshi PF): sending Balkans T2 January 2027.xlsx as BUS002 January 2027.xlsx to vokshi_70@yahoo.it
+09:58:27  INFO     Row 217 BUS002: Date Sent set to 09/12/2026.
+09:58:28  INFO     Saved child copy BUS002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:28  INFO     Moved Balkans T2 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:28  INFO     Row 223 SHA001 (SH AUTO): sending France T3 January 2027.xlsx as SHA001 January 2027.xlsx to Shauto.distributions@hotmail.com
+09:58:30  INFO     Row 223 SHA001: Date Sent set to 09/12/2026.
+09:58:30  INFO     Saved child copy SHA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:30  INFO     France T3 January 2027.xlsx is still used by 5 account(s) with no Date Sent (PAS001, SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:58:30  INFO     Row 225 MWS001 (MW Smart Automotive GmbH): sending WE T3 January 2027.xlsx as MWS001 January 2027.xlsx to info@mwsmart.de
+09:58:32  INFO     Row 225 MWS001: Date Sent set to 09/12/2026.
+09:58:33  INFO     Saved child copy MWS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:33  INFO     WE T3 January 2027.xlsx is still used by 6 account(s) with no Date Sent (TVH001, COE001, HOM001, KNE001, BHA001, HKT001). Left it in Ready to send.
+09:58:33  INFO     Row 227 SSP001 (STILIDIS S.A.): sending SE T2 January 2027.xlsx as SSP001 January 2027.xlsx to kiriakos_stilidis@stilidis.gr
+09:58:34  INFO     Row 227 SSP001: Date Sent set to 09/12/2026.
+09:58:35  INFO     Saved child copy SSP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:35  INFO     SE T2 January 2027.xlsx is still used by 1 account(s) with no Date Sent (TUT002). Left it in Ready to send.
+09:58:35  INFO     Row 229 EFE001 (EFE OTOMOBIL SAN. VE TIC.LTD.STI.): sending EFE001 January 2027.xlsx as EFE001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:58:36  INFO     Row 229 EFE001: Date Sent set to 09/12/2026.
+09:58:37  INFO     Saved child copy EFE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:37  WARNING  EFE001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:58:37  INFO     Row 231 DIE001 (Diesel Parts, SA): sending Iberia T3 January 2027.xlsx as DIE001 January 2027.xlsx to administracion@dieselparts.es
+09:58:38  INFO     Row 231 DIE001: Date Sent set to 09/12/2026.
+09:58:39  INFO     Saved child copy DIE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:39  INFO     Iberia T3 January 2027.xlsx is still used by 1 account(s) with no Date Sent (EAS001). Left it in Ready to send.
+09:58:39  INFO     Row 234 CYL004 (CYLMO AS): sending NE T3 January 2027.xlsx as CYL004 January 2027.xlsx to trond.garberg@cylmo.no
+09:58:40  INFO     Row 234 CYL004: Date Sent set to 09/12/2026.
+09:58:41  INFO     Saved child copy CYL004 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:41  INFO     NE T3 January 2027.xlsx is still used by 1 account(s) with no Date Sent (DIE003). Left it in Ready to send.
+09:58:41  INFO     Row 235 PAS001 (PIECES AUTO SERVICE): sending France T3 January 2027.xlsx as PAS001 January 2027.xlsx to pieces-auto-service@orange.fr
+09:58:42  INFO     Row 235 PAS001: Date Sent set to 09/12/2026.
+09:58:43  INFO     Saved child copy PAS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:43  INFO     France T3 January 2027.xlsx is still used by 4 account(s) with no Date Sent (SIA003, ART001, RCA001, AUT005). Left it in Ready to send.
+09:58:43  INFO     Row 238 TVH001 (TVH PARTS NV): sending WE T3 January 2027.xlsx as TVH001 January 2027.xlsx to wesley.tack@tvh.com
+09:58:44  INFO     Row 238 TVH001: Date Sent set to 09/12/2026.
+09:58:45  INFO     Saved child copy TVH001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:45  INFO     WE T3 January 2027.xlsx is still used by 5 account(s) with no Date Sent (COE001, HOM001, KNE001, BHA001, HKT001). Left it in Ready to send.
+09:58:45  INFO     Row 239 TUT002 (TUTTO RETTIFICHE SRL): sending SE T2 January 2027.xlsx as TUT002 January 2027.xlsx to antonio.viola@tuttorettifiche.it
+09:58:46  INFO     Row 239 TUT002: Date Sent set to 09/12/2026.
+09:58:47  INFO     Saved child copy TUT002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:47  INFO     Moved SE T2 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:47  INFO     Row 240 PRO007 (PROCODIS): sending PRO007 January 2027.xlsx as PRO007 January 2027.xlsx to kevin@procodisfrance.com
+09:58:48  INFO     Row 240 PRO007: Date Sent set to 09/12/2026.
+09:58:49  INFO     Saved child copy PRO007 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:49  WARNING  PRO007 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:58:49  INFO     Row 244 COE001 (elise-shop.com BV): sending WE T3 January 2027.xlsx as COE001 January 2027.xlsx to yvo@elise-shop.com
+09:58:50  INFO     Row 244 COE001: Date Sent set to 09/12/2026.
+09:58:51  INFO     Saved child copy COE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:51  INFO     WE T3 January 2027.xlsx is still used by 4 account(s) with no Date Sent (HOM001, KNE001, BHA001, HKT001). Left it in Ready to send.
+09:58:51  INFO     Row 245 ACR001 (ACR Endustri Urunleri Otomotiv ve Savunma): sending ACR001 January 2027.xlsx as ACR001 January 2027.xlsx to muge@kizilkayaltd.com.tr
+09:58:52  INFO     Row 245 ACR001: Date Sent set to 09/12/2026.
+09:58:53  INFO     Saved child copy ACR001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:53  WARNING  ACR001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+09:58:53  INFO     Row 247 HOM001 (Homann Autoteile): sending WE T3 January 2027.xlsx as HOM001 January 2027.xlsx to info@homann-autoteile.de
+09:58:54  INFO     Row 247 HOM001: Date Sent set to 09/12/2026.
+09:58:55  INFO     Saved child copy HOM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:55  INFO     WE T3 January 2027.xlsx is still used by 3 account(s) with no Date Sent (KNE001, BHA001, HKT001). Left it in Ready to send.
+09:58:55  INFO     Row 252 EAS001 (EIGAS AUTOMOCION S.L.U.): sending Iberia T3 January 2027.xlsx as EAS001 January 2027.xlsx to bm@bearmach.es
+09:58:56  INFO     Row 252 EAS001: Date Sent set to 09/12/2026.
+09:58:57  INFO     Saved child copy EAS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:57  INFO     Moved Iberia T3 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:57  INFO     Row 253 DIE003 (DIESEL SERVICE): sending NE T3 January 2027.xlsx as DIE003 January 2027.xlsx to rb@dieselservice.dk
+09:58:59  INFO     Row 253 DIE003: Date Sent set to 09/12/2026.
+09:58:59  INFO     Saved child copy DIE003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:59  INFO     Moved NE T3 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:58:59  INFO     Row 254 SIA003 (SIAB): sending France T3 January 2027.xlsx as SIA003 January 2027.xlsx to siab65@orange.fr
+09:59:01  INFO     Row 254 SIA003: Date Sent set to 09/12/2026.
+09:59:02  INFO     Saved child copy SIA003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:02  INFO     France T3 January 2027.xlsx is still used by 3 account(s) with no Date Sent (ART001, RCA001, AUT005). Left it in Ready to send.
+09:59:02  INFO     Row 256 ART001 (ARTAUG TLCS): sending France T3 January 2027.xlsx as ART001 January 2027.xlsx to yann@thelittlecarshop.com
+09:59:03  INFO     Row 256 ART001: Date Sent set to 09/12/2026.
+09:59:04  INFO     Saved child copy ART001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:04  INFO     France T3 January 2027.xlsx is still used by 2 account(s) with no Date Sent (RCA001, AUT005). Left it in Ready to send.
+09:59:04  INFO     Row 257 KNE001 (Gebr. Knechtli AG): sending WE T3 January 2027.xlsx as KNE001 January 2027.xlsx to ek@gkshop.ch
+09:59:05  INFO     Row 257 KNE001: Date Sent set to 09/12/2026.
+09:59:06  INFO     Saved child copy KNE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:06  INFO     WE T3 January 2027.xlsx is still used by 2 account(s) with no Date Sent (BHA001, HKT001). Left it in Ready to send.
+09:59:06  INFO     Row 259 BSA001 (BS Automotive BV): sending WE T2 January 2027.xlsx as BSA001 January 2027.xlsx to steve.bosmans@bsautomotive.be
+09:59:07  INFO     Row 259 BSA001: Date Sent set to 09/12/2026.
+09:59:08  INFO     Saved child copy BSA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:08  INFO     Moved WE T2 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:08  INFO     Row 261 BHA001 (Buren Hallum Automaterialen B.V.): sending WE T3 January 2027.xlsx as BHA001 January 2027.xlsx to facturen@buren-hallum.nl
+09:59:09  INFO     Row 261 BHA001: Date Sent set to 09/12/2026.
+09:59:10  INFO     Saved child copy BHA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:10  INFO     WE T3 January 2027.xlsx is still used by 1 account(s) with no Date Sent (HKT001). Left it in Ready to send.
+09:59:10  INFO     Row 262 HKT001 (HK TECHNICS): sending WE T3 January 2027.xlsx as HKT001 January 2027.xlsx to admin@hktechnics.com
+09:59:11  INFO     Row 262 HKT001: Date Sent set to 09/12/2026.
+09:59:12  INFO     Saved child copy HKT001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:12  INFO     Moved WE T3 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:12  INFO     Row 266 RCA001 (SAS RCA): sending France T3 January 2027.xlsx as RCA001 January 2027.xlsx to contact@rca-distribution.fr
+09:59:13  INFO     Row 266 RCA001: Date Sent set to 09/12/2026.
+09:59:14  INFO     Saved child copy RCA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:14  INFO     France T3 January 2027.xlsx is still used by 1 account(s) with no Date Sent (AUT005). Left it in Ready to send.
+09:59:14  INFO     Row 294 AUT005 (AUTO STYL): sending France T3 January 2027.xlsx as AUT005 January 2027.xlsx to magasin.bourg@auto-styl01.fr
+09:59:15  INFO     Row 294 AUT005: Date Sent set to 09/12/2026.
+09:59:16  INFO     Saved child copy AUT005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:16  INFO     Moved France T3 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:16  INFO     Row 329 BSD001 (BSD OTO PART LTD): sending Cyprus January 2027.xlsx as BSD001 January 2027.xlsx to mithat@cyprusautopart.com
+09:59:17  INFO     Row 329 BSD001: Date Sent set to 09/12/2026.
+09:59:18  INFO     Saved child copy BSD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:18  INFO     Moved Cyprus January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:59:18  INFO     Finished. Sent 137 email(s). Tracker rows stamped: 137.
+10:44:34  WARNING  Row 151 ECR001 is Ready but has no Price File. Skipped.
+10:44:34  WARNING  Row 194 FVC001 is Ready but has no Price File. Skipped.
+10:44:34  WARNING  Row 196 ECR002 is Ready but has no Price File. Skipped.
+10:44:34  WARNING  Row 214 ECR003 is Ready but has no Price File. Skipped.
+10:44:34  INFO     Found 27 row(s) with Ready = Y and no Date Sent.
+10:44:34  INFO     Sending from kwestfield@bgautomotive.co.uk.
+10:44:34  INFO     Row 46 VPS001 (VERSA PARTS S.L): sending VPS001 January 2027.xlsx as VPS001 January 2027.xlsx to carlos.via@versaparts.com
+10:44:35  INFO     Row 46 VPS001: Date Sent set to 09/12/2026.
+10:44:36  INFO     Saved child copy VPS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:36  WARNING  VPS001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:36  INFO     Row 49 MOT015 (4 Motive B.V.): sending MOT015 January 2027.xlsx as MOT015 January 2027.xlsx to jeffrey@4motive.nl
+10:44:38  INFO     Row 49 MOT015: Date Sent set to 09/12/2026.
+10:44:38  INFO     Saved child copy MOT015 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:38  WARNING  MOT015 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:38  INFO     Row 73 AZIM01 (AZIM OTOMOTIV ITH. VE TIC. LTD. STI.): sending AZIM00 January 2027.xlsx as AZIM01 January 2027.xlsx to muge@kizilkayaltd.com.tr
+10:44:39  INFO     Row 73 AZIM01: Date Sent set to 09/12/2026.
+10:44:40  INFO     Saved child copy AZIM01 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:40  WARNING  AZIM00 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:40  INFO     Row 76 SCC001 (EURO DEALER S.C.C.I.): sending SCC001 January 2027.xlsx as SCC001 January 2027.xlsx to euro_dealer@hotmail.com
+10:44:42  INFO     Row 76 SCC001: Date Sent set to 09/12/2026.
+10:44:42  INFO     Saved child copy SCC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:42  WARNING  SCC001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:42  INFO     Row 100 SAN002 (SANFERD USA CORP): sending SAN002 January 2027.xlsx as SAN002 January 2027.xlsx to sanferdltda@gmail.com
+10:44:44  INFO     Row 100 SAN002: Date Sent set to 09/12/2026.
+10:44:44  INFO     Saved child copy SAN002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:44  WARNING  SAN002 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:44  INFO     Row 103 ZAP001 (Zapote Auto Venta S.a.): sending ZAP001 January 2027.xlsx as ZAP001 January 2027.xlsx to mf@zautomotores.com
+10:44:46  INFO     Row 103 ZAP001: Date Sent set to 09/12/2026.
+10:44:46  INFO     Saved child copy ZAP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:47  WARNING  ZAP001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:47  INFO     Row 106 COM006 (Importaciones Alar S.A. de C.V.): sending COM006 January 2027.xlsx as COM006 January 2027.xlsx to compras5@saferefacciones.com
+10:44:48  INFO     Row 106 COM006: Date Sent set to 09/12/2026.
+10:44:49  INFO     Saved child copy COM006 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:49  WARNING  COM006 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:49  INFO     Row 112 RSF001 (RURAL SANTA FE SAICA): sending RSF001 January 2027.xlsx as RSF001 January 2027.xlsx to pablorossler@rural-santafe.com.ar
+10:44:50  INFO     Row 112 RSF001: Date Sent set to 09/12/2026.
+10:44:51  INFO     Saved child copy RSF001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:51  WARNING  RSF001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:51  INFO     Row 115 KAP001 (Kers AutoPartes SA de CV): sending KAP001 January 2027.xlsx as KAP001 January 2027.xlsx to kersautopartes@gmail.com
+10:44:52  INFO     Row 115 KAP001: Date Sent set to 09/12/2026.
+10:44:53  INFO     Saved child copy KAP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:53  WARNING  KAP001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:53  INFO     Row 125 ARA005 (AUTO REPUESTOS AVENIDA DIEZ S.A.): sending ARA005 January 2027.xlsx as ARA005 January 2027.xlsx to marvin.sandi@laguaca.cr
+10:44:54  INFO     Row 125 ARA005: Date Sent set to 09/12/2026.
+10:44:55  INFO     Saved child copy ARA005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:55  WARNING  ARA005 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:55  INFO     Row 134 IMP004 (IMP. Y COM VYG SPA): sending IMP004 January 2027.xlsx as IMP004 January 2027.xlsx to administracion@autofixexpress.cl
+10:44:56  INFO     Row 134 IMP004: Date Sent set to 09/12/2026.
+10:44:57  INFO     Saved child copy IMP004 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:57  WARNING  IMP004 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:57  INFO     Row 142 BUB001 (BUBBA AUTOPARTS LTDA): sending BUB001 January 2027.xlsx as BUB001 January 2027.xlsx to nparra@bbap.cl
+10:44:58  INFO     Row 142 BUB001: Date Sent set to 09/12/2026.
+10:44:59  INFO     Saved child copy BUB001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:44:59  WARNING  BUB001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:44:59  INFO     Row 159 CHE001 (CHECOREPUESTOS SAS): sending CHE001 January 2027.xlsx as CHE001 January 2027.xlsx to gerencia@checorepuestos.com
+10:45:00  INFO     Row 159 CHE001: Date Sent set to 09/12/2026.
+10:45:01  INFO     Saved child copy CHE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:01  WARNING  CHE001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:01  INFO     Row 162 RAE001 (Distribuidora de Repuestos): sending RAE001 January 2027.xlsx as RAE001 January 2027.xlsx to mreynoso@eurorepuestos.com
+10:45:02  INFO     Row 162 RAE001: Date Sent set to 09/12/2026.
+10:45:03  INFO     Saved child copy RAE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:03  WARNING  RAE001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:03  INFO     Row 180 SPC001 (STARKE PARTS COMERCIO): sending SPC001 January 2027.xlsx as SPC001 January 2027.xlsx to fernando.santos@starkeparts.com
+10:45:04  INFO     Row 180 SPC001: Date Sent set to 09/12/2026.
+10:45:05  INFO     Saved child copy SPC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:05  WARNING  SPC001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:05  INFO     Row 184 LAN002 (Ld Center Comercial LTDA): sending LAN002 January 2027.xlsx as LAN002 January 2027.xlsx to compras@ldcenter.com.br
+10:45:06  INFO     Row 184 LAN002: Date Sent set to 09/12/2026.
+10:45:07  INFO     Saved child copy LAN002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:07  WARNING  LAN002 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:07  INFO     Row 200 PZI002 (IMPREZARIAL S.A. Cedula Juridica): sending PZI002 January 2027.xlsx as PZI002 January 2027.xlsx to nzamora@proyza.com
+10:45:08  ERROR    Row 200 PZI002: email failed. Date Sent left blank.
+Traceback (most recent call last):
+  File "/Users/user/Desktop/Price Increase 2027/send_price_file_export.py", line 528, in main
+    send_price_file(token, price_file, row, attachment_name)
+  File "/Users/user/Desktop/Price Increase 2027/send_price_file_export.py", line 397, in send_price_file
+    "contentBytes": base64.b64encode(attachment_bytes(price_file)).decode(),
+  File "/Users/user/Desktop/Price Increase 2027/send_price_file_export.py", line 288, in attachment_bytes
+    raise ValueError(
+ValueError: PZI002 January 2027.xlsx: column 4 has no price in row 2. Not sent. Check the layout.
+10:45:08  INFO     Row 205 STC001 (STAR CARS): sending STC001 January 2027.xlsx as STC001 January 2027.xlsx to info@starcars.sr
+10:45:09  INFO     Row 205 STC001: Date Sent set to 09/12/2026.
+10:45:10  INFO     Saved child copy STC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:10  WARNING  STC001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:10  INFO     Row 213 CPR001 (CR PARTS LTDA): sending CPR001 January 2027.xlsx as CPR001 January 2027.xlsx to juliana@hsimports.com.br
+10:45:11  INFO     Row 213 CPR001: Date Sent set to 09/12/2026.
+10:45:12  INFO     Saved child copy CPR001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:12  WARNING  CPR001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:12  INFO     Row 215 DNY001 (DANY LTDA): sending DNY001 January 2027.xlsx as DNY001 January 2027.xlsx to import@dany.com.uy
+10:45:14  INFO     Row 215 DNY001: Date Sent set to 09/12/2026.
+10:45:14  INFO     Saved child copy DNY001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:14  WARNING  DNY001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:14  INFO     Row 242 PAM001 (P&M PARTS, C.A.): sending PAM001 January 2027.xlsx as PAM001 January 2027.xlsx to PYMPARTS@GMAIL.COM
+10:45:16  INFO     Row 242 PAM001: Date Sent set to 09/12/2026.
+10:45:16  INFO     Saved child copy PAM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:17  WARNING  PAM001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:17  INFO     Row 243 LCV001 (LAND CAR DE VENEZUELA, C.A): sending LCV001 January 2027.xlsx as LCV001 January 2027.xlsx to georges.dao@landroverdevenezuela.com
+10:45:18  INFO     Row 243 LCV001: Date Sent set to 09/12/2026.
+10:45:19  INFO     Saved child copy LCV001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:19  WARNING  LCV001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:19  INFO     Row 246 CTR001 (COMERCIALIZADORA TURBO-RODHER SA DE CV): sending CTR001 January 2027.xlsx as CTR001 January 2027.xlsx to carlos.rogba@hotmail.com
+10:45:20  INFO     Row 246 CTR001: Date Sent set to 09/12/2026.
+10:45:20  INFO     Saved child copy CTR001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:21  WARNING  CTR001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:21  INFO     Row 248 COD001 (Cody Parts Curacao BV): sending COD001 January 2027.xlsx as COD001 January 2027.xlsx to sales@codyparts.com
+10:45:22  INFO     Row 248 COD001: Date Sent set to 09/12/2026.
+10:45:23  INFO     Saved child copy COD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:23  WARNING  COD001 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:23  INFO     Row 251 EUR005 (Europarts Curacao): sending EUR005 January 2027.xlsx as EUR005 January 2027.xlsx to europartscuracao@gmail.com
+10:45:24  INFO     Row 251 EUR005: Date Sent set to 09/12/2026.
+10:45:25  INFO     Saved child copy EUR005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:25  WARNING  EUR005 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:25  INFO     Row 255 EMF002 (EVARISTO MORENO FERNANDEZ): sending EMF002 January 2027.xlsx as EMF002 January 2027.xlsx to erickmb0490@gmail.com
+10:45:26  INFO     Row 255 EMF002: Date Sent set to 09/12/2026.
+10:45:27  INFO     Saved child copy EMF002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:27  WARNING  EMF002 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:27  INFO     Row 267 MRA002 (LA META REPUESTOS AUTOMOTRICES S. DE R.L.): sending MRA002 January 2027.xlsx as MRA002 January 2027.xlsx to abidan.perdomo@lametahn.com
+10:45:29  INFO     Row 267 MRA002: Date Sent set to 09/12/2026.
+10:45:29  INFO     Saved child copy MRA002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:45:29  WARNING  MRA002 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:45:29  INFO     Finished. Sent 26 email(s). Tracker rows stamped: 26.
+10:52:51  INFO     Found 1 row(s) with Ready = Y and no Date Sent.
+10:52:51  INFO     Sending from kwestfield@bgautomotive.co.uk.
+10:52:51  INFO     Row 200 PZI002 (IMPREZARIAL S.A. Cedula Juridica): sending PZI002 January 2027.xlsx as PZI002 January 2027.xlsx to nzamora@proyza.com
+10:52:52  INFO     Row 200 PZI002: Date Sent set to 09/12/2026.
+10:52:53  INFO     Saved child copy PZI002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+10:52:53  WARNING  PZI002 January 2027.xlsx is already in Sent. Left the copy in Ready to send.
+10:52:53  INFO     Finished. Sent 1 email(s). Tracker rows stamped: 1.
+08:51:39  INFO     Found 61 row(s) with Ready = Y and no Date Sent.
+08:51:40  INFO     Sending from kwestfield@bgautomotive.co.uk.
+08:51:40  INFO     Row 7 PGT001 (BNT SOCIETE): sending PGT001 January 2027.xlsx as PGT001 January 2027.xlsx to general.manager@algeria-pearl.com
+08:51:40  INFO     Row 7 PGT001: Date Sent set to 14/12/2026.
+08:51:40  INFO     Moved PGT001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:41  INFO     Row 22 MAG001 (Maghreb Accsessoires): sending MAG001 January 2027.xlsx as MAG001 January 2027.xlsx to amine.adibfilali@maghrebaccessoires.com
+08:51:41  INFO     Row 22 MAG001: Date Sent set to 14/12/2026.
+08:51:41  INFO     Moved MAG001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:41  INFO     Row 23 TPR002 (STE TEKAYA SPARE PARTS T.P.R): sending TPR002 January 2027.xlsx as TPR002 January 2027.xlsx to ahmed.tekaya@topnet.tn
+08:51:42  INFO     Row 23 TPR002: Date Sent set to 14/12/2026.
+08:51:42  INFO     Moved TPR002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:42  INFO     Row 24 NSI001 (NORTHSIDE IMPORTS): sending NSI001 January 2027.xlsx as NSI001 January 2027.xlsx to jillian@northsideimports.com
+08:51:42  INFO     Row 24 NSI001: Date Sent set to 14/12/2026.
+08:51:42  INFO     Moved NSI001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:43  INFO     Row 27 PAC006 (PIECES AUTO CONCORD): sending PAC006 January 2027.xlsx as PAC006 January 2027.xlsx to sadjad.sileman@paconcorde.re
+08:51:43  INFO     Row 27 PAC006: Date Sent set to 14/12/2026.
+08:51:43  INFO     Moved PAC006 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:43  INFO     Row 30 ECP007 (EURO CAR PARTS PTY LTD): sending ECP007 January 2027.xlsx as ECP007 January 2027.xlsx to weix@asv.com.au
+08:51:44  INFO     Row 30 ECP007: Date Sent set to 14/12/2026.
+08:51:44  INFO     Moved ECP007 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:44  INFO     Row 32 EKA001 (EKAUTO SARL): sending EKA001 January 2027.xlsx as EKA001 January 2027.xlsx to ekauto.sarl@gmail.com
+08:51:45  INFO     Row 32 EKA001: Date Sent set to 14/12/2026.
+08:51:45  INFO     Moved EKA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:45  INFO     Row 33 YSP001 (YUDAN PAI LTD): sending YSP001 January 2027.xlsx as YSP001 January 2027.xlsx to kobi.agami@gmail.com
+08:51:45  INFO     Row 33 YSP001: Date Sent set to 14/12/2026.
+08:51:45  INFO     Moved YSP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:45  INFO     Row 35 ARA003 (Araz Motors LLC): sending ARA003 January 2027.xlsx as ARA003 January 2027.xlsx to ialiyev@ad-arazmotors.com
+08:51:46  INFO     Row 35 ARA003: Date Sent set to 14/12/2026.
+08:51:46  INFO     Moved ARA003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:46  INFO     Row 51 SMG001 (SMG Engineering Automotive Company): sending SMG001 January 2027.xlsx as SMG001 January 2027.xlsx to kirelos.gamal@smg.com.eg
+08:51:47  INFO     Row 51 SMG001: Date Sent set to 14/12/2026.
+08:51:47  INFO     Moved SMG001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:47  INFO     Row 52 SARL01 (S.A.R.L MIMOUSA AUTO): sending SARL01 January 2027.xlsx as SARL01 January 2027.xlsx to mimousauto@yahoo.fr
+08:51:47  INFO     Row 52 SARL01: Date Sent set to 14/12/2026.
+08:51:48  INFO     Moved SARL01 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:48  INFO     Row 56 ATB001 (AUTOBANI 2000): sending ATB001 January 2027.xlsx as ATB001 January 2027.xlsx to b.khundadze@autobani2000.ge
+08:51:48  INFO     Row 56 ATB001: Date Sent set to 14/12/2026.
+08:51:48  INFO     Moved ATB001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:48  INFO     Row 58 ALF003 (AL RAFEEDA CO): sending ALF003 January 2027.xlsx as ALF003 January 2027.xlsx to a.monem.wizry@alrafeeda.com
+08:51:49  INFO     Row 58 ALF003: Date Sent set to 14/12/2026.
+08:51:49  INFO     Moved ALF003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:49  INFO     Row 66 IMP003 (IMPALA AUTO SPARES LTD): sending IMP003 January 2027.xlsx as IMP003 January 2027.xlsx to info@impalaauto.com
+08:51:50  INFO     Row 66 IMP003: Date Sent set to 14/12/2026.
+08:51:50  INFO     Moved IMP003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:50  INFO     Row 67 PSA003 (PIECES SERVICE AUTO SUD): sending PSA003 January 2027.xlsx as PSA003 January 2027.xlsx to elodie@psadamaly.fr
+08:51:50  INFO     Row 67 PSA003: Date Sent set to 14/12/2026.
+08:51:50  INFO     Moved PSA003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:50  INFO     Row 68 SAG003 (SAGAP): sending SAG003 January 2027.xlsx as SAG003 January 2027.xlsx to import@sagap.tn
+08:51:51  INFO     Row 68 SAG003: Date Sent set to 14/12/2026.
+08:51:51  INFO     Moved SAG003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:51  INFO     Row 74 AUT003 (AUTOMIUM): sending AUT003 January 2027.xlsx as AUT003 January 2027.xlsx to driss.guennoun@automium.ma
+08:51:52  INFO     Row 74 AUT003: Date Sent set to 14/12/2026.
+08:51:52  INFO     Moved AUT003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:52  INFO     Row 75 PSA002 (PIECES SERVICE AUTO EST): sending PSA002 January 2027.xlsx as PSA002 January 2027.xlsx to elodie@psadamaly.fr
+08:51:52  INFO     Row 75 PSA002: Date Sent set to 14/12/2026.
+08:51:52  INFO     Moved PSA002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:52  INFO     Row 81 HAB001 (H & B FOR IMPORT & EXPORT): sending HAB001 January 2027.xlsx as HAB001 January 2027.xlsx to alfred.hazari@gmail.com
+08:51:53  INFO     Row 81 HAB001: Date Sent set to 14/12/2026.
+08:51:53  INFO     Moved HAB001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:53  INFO     Row 83 COT002 (COTUMAU): sending COT002 January 2027.xlsx as COT002 January 2027.xlsx to purchase@cotumau.com
+08:51:54  INFO     Row 83 COT002: Date Sent set to 14/12/2026.
+08:51:54  INFO     Moved COT002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:54  INFO     Row 85 IMP005 (IMPALA DOWNTWON LTD): sending IMP005 January 2027.xlsx as IMP005 January 2027.xlsx to raza@idt.co.ke
+08:51:55  INFO     Row 85 IMP005: Date Sent set to 14/12/2026.
+08:51:55  INFO     Moved IMP005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:55  INFO     Row 86 PIT001 (Pro International For Trading): sending PIT001 January 2027.xlsx as PIT001 January 2027.xlsx to ANIS@PROINTERNATIONAL.NET
+08:51:56  INFO     Row 86 PIT001: Date Sent set to 14/12/2026.
+08:51:56  INFO     Moved PIT001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:56  INFO     Row 90 SHL001 (Group Shlomo Naor LTD): sending SHL001 January 2027.xlsx as SHL001 January 2027.xlsx to snpartsnew@gmail.com
+08:51:56  INFO     Row 90 SHL001: Date Sent set to 14/12/2026.
+08:51:56  INFO     Moved SHL001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:56  INFO     Row 91 AAA01 (SAS A.A.A): sending AAA01 January 2027.xlsx as AAA01 January 2027.xlsx to oquemener@sifalogistics.com
+08:51:57  INFO     Row 91 AAA01: Date Sent set to 14/12/2026.
+08:51:57  INFO     Moved AAA01 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:57  INFO     Row 93 SED003 (SEDAM): sending SED003 January 2027.xlsx as SED003 January 2027.xlsx to sedam.sarl@orange.fr
+08:51:57  INFO     Row 93 SED003: Date Sent set to 14/12/2026.
+08:51:58  INFO     Moved SED003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:58  INFO     Row 95 CHA003 (CHAMSUL): sending CHA003 January 2027.xlsx as CHA003 January 2027.xlsx to chamsul.reunion@gmail.com
+08:51:58  INFO     Row 95 CHA003: Date Sent set to 14/12/2026.
+08:51:58  INFO     Moved CHA003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:58  INFO     Row 104 HAJ001 (Moving Parts DWC LLC): sending HAJ001 January 2027.xlsx as HAJ001 January 2027.xlsx to hmakahleh@autoexcellence-jo.com
+08:51:59  INFO     Row 104 HAJ001: Date Sent set to 14/12/2026.
+08:51:59  INFO     Moved HAJ001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:59  INFO     Row 126 BAV001 (TIBAO): sending BAV001 January 2027.xlsx as BAV001 January 2027.xlsx to gsales@tibao.ae
+08:51:59  INFO     Row 126 BAV001: Date Sent set to 14/12/2026.
+08:51:59  INFO     Moved BAV001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:51:59  INFO     Row 127 APS003 (AUTO PARTS SARLU): sending APS003 January 2027.xlsx as APS003 January 2027.xlsx to autoparts.madagascar@gmail.com
+08:52:00  INFO     Row 127 APS003: Date Sent set to 14/12/2026.
+08:52:00  INFO     Moved APS003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:00  INFO     Row 130 GTC001 (GEDNICO TRADING CO.): sending GTC001 January 2027.xlsx as GTC001 January 2027.xlsx to david@gednico.com
+08:52:01  INFO     Row 130 GTC001: Date Sent set to 14/12/2026.
+08:52:01  INFO     Moved GTC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:01  INFO     Row 133 AUTO01 (ALL EURO PARTS LTD): sending AUTO01 January 2027.xlsx as AUTO01 January 2027.xlsx to auric@alleuroparts.co.nz
+08:52:01  INFO     Row 133 AUTO01: Date Sent set to 14/12/2026.
+08:52:02  INFO     Moved AUTO01 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:02  INFO     Row 138 TAE001 (TANG AUTO EQUIPMENT): sending TAE001 January 2027.xlsx as TAE001 January 2027.xlsx to tangauto@usa.net
+08:52:02  INFO     Row 138 TAE001: Date Sent set to 14/12/2026.
+08:52:02  INFO     Moved TAE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:02  INFO     Row 147 JSC001 (Jordan Supply Company): sending JSC001 January 2027.xlsx as JSC001 January 2027.xlsx to info@tazweid.co
+08:52:03  INFO     Row 147 JSC001: Date Sent set to 14/12/2026.
+08:52:03  INFO     Moved JSC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:03  INFO     Row 152 PHI001 (Philadelphia auto parts company): sending PHI001 January 2027.xlsx as PHI001 January 2027.xlsx to ali@alameer.ps
+08:52:04  INFO     Row 152 PHI001: Date Sent set to 14/12/2026.
+08:52:04  INFO     Moved PHI001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:04  INFO     Row 153 ADN001 (AUTO PIECES DU NORD): sending ADN001 January 2027.xlsx as ADN001 January 2027.xlsx to autopiece.cassam@yahoo.fr
+08:52:05  INFO     Row 153 ADN001: Date Sent set to 14/12/2026.
+08:52:05  INFO     Moved ADN001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:05  INFO     Row 160 ETS004 (ETS SMITH): sending ETS004 January 2027.xlsx as ETS004 January 2027.xlsx to ets-smith@wanadoo.fr
+08:52:05  INFO     Row 160 ETS004: Date Sent set to 14/12/2026.
+08:52:05  INFO     Moved ETS004 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:05  INFO     Row 172 SAC001 (SOCIETE ANTILLAISE COMMERCIALE ET INDUSTRIELL): sending SAC001 January 2027.xlsx as SAC001 January 2027.xlsx to laurence.laboueganther@loret.net
+08:52:06  INFO     Row 172 SAC001: Date Sent set to 14/12/2026.
+08:52:06  INFO     Moved SAC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:06  INFO     Row 174 JUN001 (JUNWOO APS): sending JUN001 January 2027.xlsx as JUN001 January 2027.xlsx to hsyu@junwoo.co.kr
+08:52:07  INFO     Row 174 JUN001: Date Sent set to 14/12/2026.
+08:52:07  INFO     Moved JUN001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:07  INFO     Row 179 TSV001 (TSV AUTO): sending TSV001 January 2027.xlsx as TSV001 January 2027.xlsx to tsv.auto@wanadoo.fr
+08:52:07  INFO     Row 179 TSV001: Date Sent set to 14/12/2026.
+08:52:07  INFO     Moved TSV001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:07  INFO     Row 182 ECO001 (ECONO ACCESSOIRIES IMPORT): sending ECO001 January 2027.xlsx as ECO001 January 2027.xlsx to manuarii@econoparts.pf
+08:52:08  INFO     Row 182 ECO001: Date Sent set to 14/12/2026.
+08:52:08  INFO     Moved ECO001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:08  INFO     Row 186 CRS001 (CRUISE AUTO SPARES): sending CRS001 January 2027.xlsx as CRS001 January 2027.xlsx to cruisespares@gmail.com
+08:52:09  INFO     Row 186 CRS001: Date Sent set to 14/12/2026.
+08:52:09  INFO     Moved CRS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:09  INFO     Row 192 SAP005 (Selected Auto Parts): sending SAP005 January 2027.xlsx as SAP005 January 2027.xlsx to haim@selected.parts
+08:52:09  INFO     Row 192 SAP005: Date Sent set to 14/12/2026.
+08:52:09  INFO     Moved SAP005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:09  INFO     Row 197 AHA001 (AL-HUJJAT AUTOSPARES): sending AHA001 January 2027.xlsx as AHA001 January 2027.xlsx to alhujjatautospares@yahoo.com
+08:52:10  INFO     Row 197 AHA001: Date Sent set to 14/12/2026.
+08:52:10  INFO     Moved AHA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:10  INFO     Row 199 QCP002 (QUEST CAR PARTS LTD): sending QCP002 January 2027.xlsx as QCP002 January 2027.xlsx to info@questcarparts.com
+08:52:11  INFO     Row 199 QCP002: Date Sent set to 14/12/2026.
+08:52:11  INFO     Moved QCP002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:11  INFO     Row 203 MAD001 (MADININAUTO): sending MAD001 January 2027.xlsx as MAD001 January 2027.xlsx to MADININA@WANADOO.FR
+08:52:12  INFO     Row 203 MAD001: Date Sent set to 14/12/2026.
+08:52:12  INFO     Moved MAD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:12  INFO     Row 218 COM007 (COMPTOIR PIECES AUTO): sending COM007 January 2027.xlsx as COM007 January 2027.xlsx to raiz.alidina@gmail.com
+08:52:13  INFO     Row 218 COM007: Date Sent set to 14/12/2026.
+08:52:13  INFO     Moved COM007 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:13  INFO     Row 219 MOG001 (MOROGORO AUTOMOBILE CENTRE LTD): sending MOG001 January 2027.xlsx as MOG001 January 2027.xlsx to operations@macltd.net
+08:52:13  INFO     Row 219 MOG001: Date Sent set to 14/12/2026.
+08:52:13  INFO     Moved MOG001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:13  INFO     Row 220 ACNZ00 (ABD Group): sending ACNZ00 January 2027.xlsx as ACNZ00 January 2027.xlsx to matt@abdgroup.co.nz
+08:52:14  INFO     Row 220 ACNZ00: Date Sent set to 14/12/2026.
+08:52:14  INFO     Moved ACNZ00 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:14  INFO     Row 221 PZI001 (P&Z Intertrade LLC): sending PZI001 January 2027.xlsx as PZI001 January 2027.xlsx to pzintertrade@outlook.com
+08:52:14  INFO     Row 221 PZI001: Date Sent set to 14/12/2026.
+08:52:14  INFO     Moved PZI001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:14  INFO     Row 222 DAI001 (DAIMLER DOUMIT): sending DAI001 January 2027.xlsx as DAI001 January 2027.xlsx to k_d1@hotmail.com
+08:52:15  INFO     Row 222 DAI001: Date Sent set to 14/12/2026.
+08:52:15  INFO     Moved DAI001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:15  INFO     Row 224 KEM002 (KEMACO): sending KEM002 January 2027.xlsx as KEM002 January 2027.xlsx to info@kemaco.com.lb
+08:52:16  INFO     Row 224 KEM002: Date Sent set to 14/12/2026.
+08:52:16  INFO     Moved KEM002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:16  INFO     Row 226 SAC002 (SOCIETE ANTILLAISE COMMERCIALE ET INDUSTRIELL): sending SAC002 January 2027.xlsx as SAC002 January 2027.xlsx to frederic.dorbin@loret.net
+08:52:16  INFO     Row 226 SAC002: Date Sent set to 14/12/2026.
+08:52:16  INFO     Moved SAC002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:16  INFO     Row 230 BAH002 (BECK ARNLEY HOLDINGS LLC): sending BAH002 January 2027.xlsx as BAH002 January 2027.xlsx to Michi.Wormack@driv.com
+08:52:17  INFO     Row 230 BAH002: Date Sent set to 14/12/2026.
+08:52:17  INFO     Moved BAH002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:17  INFO     Row 232 TGA001 (T-G AUTOWERKS): sending TGA001 January 2027.xlsx as TGA001 January 2027.xlsx to PRATEEK@GANGWANI.CO.IN
+08:52:17  INFO     Row 232 TGA001: Date Sent set to 14/12/2026.
+08:52:17  INFO     Moved TGA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:17  INFO     Row 236 GREG01 (Gregs Motor Spares): sending GREG01 January 2027.xlsx as GREG01 January 2027.xlsx to mel@gregsmotorspares.com
+08:52:18  INFO     Row 236 GREG01: Date Sent set to 14/12/2026.
+08:52:18  INFO     Moved GREG01 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:18  INFO     Row 241 SOS001 (SOS PIECES AUTO ABYMES): sending SOS001 January 2027.xlsx as SOS001 January 2027.xlsx to jeromecerez@gmail.com
+08:52:19  INFO     Row 241 SOS001: Date Sent set to 14/12/2026.
+08:52:19  INFO     Moved SOS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:19  INFO     Row 249 JAE001 (JAE PARTS): sending JAE001 January 2027.xlsx as JAE001 January 2027.xlsx to jay@jaeparts.com
+08:52:19  INFO     Row 249 JAE001: Date Sent set to 14/12/2026.
+08:52:19  INFO     Moved JAE001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:19  INFO     Row 250 AAP004 (Aryans Auto parts): sending AAP004 January 2027.xlsx as AAP004 January 2027.xlsx to lalithe@aryan.lk
+08:52:20  INFO     Row 250 AAP004: Date Sent set to 14/12/2026.
+08:52:20  INFO     Moved AAP004 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:20  INFO     Row 258 SAC003 (SOCIETE ANTILLAISE COMMERCIALE ET INDUSTRIELL): sending SAC003 January 2027.xlsx as SAC003 January 2027.xlsx to dawan.theodore@loret.net
+08:52:20  INFO     Row 258 SAC003: Date Sent set to 14/12/2026.
+08:52:20  INFO     Moved SAC003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:20  INFO     Row 263 DIS002 (DISKAL PAI): sending DIS002 January 2027.xlsx as DIS002 January 2027.xlsx to adamz@diskalpai.com
+08:52:21  INFO     Row 263 DIS002: Date Sent set to 14/12/2026.
+08:52:21  INFO     Moved DIS002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:21  INFO     Row 265 PWM001 (Paul Walbran Motors): sending PWM001 January 2027.xlsx as PWM001 January 2027.xlsx to mgparts.nz@outlook.com
+08:52:21  INFO     Row 265 PWM001: Date Sent set to 14/12/2026.
+08:52:21  INFO     Moved PWM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+08:52:21  INFO     Finished. Sent 61 email(s). Tracker rows stamped: 61.
+09:28:22  INFO     Found 1 row(s) with Ready = Y and no Date Sent.
+09:28:22  INFO     Sending from kwestfield@bgautomotive.co.uk.
+09:28:22  INFO     Row 237 APD013 (AUTO PIECES DU CENTRE): sending APD013 January 2027.xlsx as APD013 January 2027.xlsx to apcentre976@gmail.com
+09:28:23  INFO     Row 237 APD013: Date Sent set to 14/12/2026.
+09:28:23  INFO     Moved APD013 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/Export/Sent
+09:28:23  INFO     Finished. Sent 1 email(s). Tracker rows stamped: 1.

@@ -1,0 +1,663 @@
+11:39:34  INFO     Found 67 row(s) with Ready = Y and no Date Sent.
+11:39:34  WARNING  The tracker is open in Excel. Date Sent and Comments will not be written. Emails will still be sent and files will still be moved.
+11:39:34  INFO     Sending from kwestfield@bgautomotive.co.uk.
+11:39:34  INFO     Row 12 EUL001 (EU NORWICH): sending EUL001 January 2027.xlsx to colin.pope@eu-linco.co.uk
+11:39:35  WARNING  Row 12 EUL001: sent. Tracker left unchanged because it is open in Excel.
+11:39:35  INFO     Moved EUL001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+11:39:35  INFO     Row 15 ATZ003 (A TO Z AUTOPARTS LTD BIRMINGHAM): sending ATZ003 January 2027.xlsx to jack@atozautoparts.net
+11:39:37  WARNING  Row 15 ATZ003: sent. Tracker left unchanged because it is open in Excel.
+11:39:37  INFO     Moved ATZ003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+11:39:37  INFO     Row 16 FG7001 (FG7 LTD): sending FG7001 January 2027.xlsx to davina@fg7.co.uk, purchasing@fg7.co.uk, marc@fg7.co.uk
+11:39:38  WARNING  Row 16 FG7001: sent. Tracker left unchanged because it is open in Excel.
+11:39:38  INFO     Moved FG7001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+11:39:38  INFO     Row 17 HSC001 (HS COMPONENTS): sending HSC001 January 2027.xlsx to paul.starling@hscomponents.co.uk
+11:39:39  WARNING  Row 17 HSC001: sent. Tracker left unchanged because it is open in Excel.
+11:39:39  INFO     Moved HSC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+11:39:39  INFO     Row 18 RTG001 (RTG AUTOMOTIVE): sending RTG001 January 2027.xlsx to phil@rtgautomotive.co.uk
+11:39:40  WARNING  Row 18 RTG001: sent. Tracker left unchanged because it is open in Excel.
+11:39:40  INFO     Moved RTG001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+11:39:40  INFO     Finished. Sent 5 email(s). Tracker rows stamped: 0.
+14:48:56  INFO     Found 67 row(s) with Ready = Y and no Date Sent.
+14:48:56  WARNING  The tracker is open in Excel. Date Sent and Comments will not be written. Emails will still be sent and files will still be moved.
+14:48:56  INFO     Sending from kwestfield@bgautomotive.co.uk.
+14:48:56  INFO     Row 20 ULT001 (ULTRA PARTS): sending ULT001 January 2027.xlsx as ULT001 January 2027.xlsx to gmr@ultrapartsltd.co.uk
+14:48:57  WARNING  Row 20 ULT001: sent. Tracker left unchanged because it is open in Excel.
+14:48:57  INFO     Moved ULT001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:48:57  INFO     Row 21 MPD007 (MOTOR PARTS DIRECT HODDESDON): sending MPD007 January 2027.xlsx as MPD007 January 2027.xlsx to Benjamin.Griffiths@mpdonline.co.uk
+14:48:58  WARNING  Row 21 MPD007: sent. Tracker left unchanged because it is open in Excel.
+14:48:58  INFO     Moved MPD007 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:48:58  INFO     Row 22 TOP001 (Kingdom Motor Factors Limited): sending TOP001 January 2027.xlsx as TOP001 January 2027.xlsx to cvir@toppart.ie
+14:48:59  WARNING  Row 22 TOP001: sent. Tracker left unchanged because it is open in Excel.
+14:48:59  INFO     Moved TOP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:48:59  INFO     Row 23 APX001 (Apex Auto Parts): sending APX001 January 2027.xlsx as APX001 January 2027.xlsx to accounts@apexautoparts.co.uk
+14:49:00  WARNING  Row 23 APX001: sent. Tracker left unchanged because it is open in Excel.
+14:49:00  INFO     Moved APX001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:00  INFO     Row 25 QUA005 (QUALVECOM LTD): sending QUA005 January 2027.xlsx as QUA005 January 2027.xlsx to andrew.dunne@qualvecom.ie
+14:49:01  WARNING  Row 25 QUA005: sent. Tracker left unchanged because it is open in Excel.
+14:49:01  INFO     Moved QUA005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:01  INFO     Row 26 MWR001 (Spartan Motor Factors): sending MWR001 January 2027.xlsx as MWR001 January 2027.xlsx to chris.c@spartanmotorfactors.co.uk
+14:49:02  WARNING  Row 26 MWR001: sent. Tracker left unchanged because it is open in Excel.
+14:49:02  INFO     MWR001 January 2027.xlsx is still needed by TET002. Left it in Ready to send.
+14:49:02  INFO     Row 29 NEV001 (NEVLOCK ENGINE COMPONENTS LTD): sending NEV001 January 2027.xlsx as NEV001 January 2027.xlsx to Leecolven@nevlock.co.uk
+14:49:03  WARNING  Row 29 NEV001: sent. Tracker left unchanged because it is open in Excel.
+14:49:03  INFO     Moved NEV001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:03  INFO     Row 30 UAF001 (UNITY AUTO FACTORS LTD BYFLEET): sending UAF001 January 2027.xlsx as UAF001 January 2027.xlsx to neil@unityautofactors.co.uk
+14:49:04  WARNING  Row 30 UAF001: sent. Tracker left unchanged because it is open in Excel.
+14:49:04  INFO     Moved UAF001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:04  INFO     Row 35 JAP003 (JAS AUTO PANELS & ACCESSORIES LTD): sending JAP003 January 2027.xlsx as JAP003 January 2027.xlsx to abid@jas-auto.co.uk, sales@jas-auto.co.uk
+14:49:05  WARNING  Row 35 JAP003: sent. Tracker left unchanged because it is open in Excel.
+14:49:05  INFO     Moved JAP003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:05  INFO     Row 36 SER002 (SERFAC): sending SER002 January 2027.xlsx as SER002 January 2027.xlsx to f.farrel@serfac.ie
+14:49:07  WARNING  Row 36 SER002: sent. Tracker left unchanged because it is open in Excel.
+14:49:07  INFO     Moved SER002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:07  INFO     Row 39 ATZ001 (ACD LTD): sending ATZ001 January 2027.xlsx as ATZ001 January 2027.xlsx to accountsacd@hotmail.co.uk
+14:49:08  WARNING  Row 39 ATZ001: sent. Tracker left unchanged because it is open in Excel.
+14:49:08  INFO     Moved ATZ001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:08  INFO     Row 44 O2O001 (ONE 2 ONE AUTOS LTD): sending O2O001 January 2027.xlsx as O2O001 January 2027.xlsx to one2oneautosltd@hotmail.com
+14:49:09  WARNING  Row 44 O2O001: sent. Tracker left unchanged because it is open in Excel.
+14:49:09  INFO     Moved O2O001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:09  INFO     Row 45 BMS005 (BMS AUTOMOTIVE LTD): sending BMS005 January 2027.xlsx as BMS005 January 2027.xlsx to accounts@bmsautomotive.co.uk
+14:49:10  WARNING  Row 45 BMS005: sent. Tracker left unchanged because it is open in Excel.
+14:49:10  INFO     Moved BMS005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:10  INFO     Row 46 TMF002 (TM FACTORS LTD HEREFORD): sending TMF002 January 2027.xlsx as TMF002 January 2027.xlsx to francis@tmfactors.co.uk
+14:49:11  WARNING  Row 46 TMF002: sent. Tracker left unchanged because it is open in Excel.
+14:49:11  INFO     Moved TMF002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:11  INFO     Row 47 TMF003 (TOTAL MOTOR FACTORS LTD): sending TMF003 January 2027.xlsx as TMF003 January 2027.xlsx to mark@totalmotorfactors.com
+14:49:12  WARNING  Row 47 TMF003: sent. Tracker left unchanged because it is open in Excel.
+14:49:12  INFO     Moved TMF003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:12  INFO     Row 49 KAS001 (KENS AUTO SPARES): sending KAS001 January 2027.xlsx as KAS001 January 2027.xlsx to moiz@doctorcarparts.com
+14:49:13  WARNING  Row 49 KAS001: sent. Tracker left unchanged because it is open in Excel.
+14:49:14  INFO     Moved KAS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:14  INFO     Row 50 ATM002 (ALL TYPES MOTOR FACTORS (Cardiff)): sending ATM002 January 2027.xlsx as ATM002 January 2027.xlsx to accounts@alltypesmotorfactors.co.uk
+14:49:15  WARNING  Row 50 ATM002: sent. Tracker left unchanged because it is open in Excel.
+14:49:15  INFO     Moved ATM002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:15  INFO     Row 52 VCP002 (VALUE CAR PARTS DISTRIBUTION LTD): sending VCP002 January 2027.xlsx as VCP002 January 2027.xlsx to ishtiaq.malik@avdl.co.uk, dipesh@avdl.co.uk
+14:49:16  WARNING  Row 52 VCP002: sent. Tracker left unchanged because it is open in Excel.
+14:49:16  INFO     VCP002 January 2027.xlsx is still needed by VCP003, VCP004. Left it in Ready to send.
+14:49:16  INFO     Row 53 VCP003 (VALUE CAR PARTS DISTRIBUTION LTD (PERIVALE)): sending VCP002 January 2027.xlsx as VCP003 January 2027.xlsx to avch02@gmail.com
+14:49:17  WARNING  Row 53 VCP003: sent. Tracker left unchanged because it is open in Excel.
+14:49:17  INFO     VCP002 January 2027.xlsx is still needed by VCP004. Left it in Ready to send.
+14:49:17  INFO     Row 55 LUL001 (LEISUREWAYS UK LTD): sending LUL001 BUT001 January 2027.xlsx as LUL001 January 2027.xlsx to office@leisureways.co.uk
+14:49:18  WARNING  Row 55 LUL001: sent. Tracker left unchanged because it is open in Excel.
+14:49:18  INFO     LUL001 BUT001 January 2027.xlsx is still needed by BUT001. Left it in Ready to send.
+14:49:18  INFO     Row 60 AUT015 (AUTOPARTS EXPRESS): sending AUT015 January 2027.xlsx as AUT015 January 2027.xlsx to glen@autoparts.ie
+14:49:19  WARNING  Row 60 AUT015: sent. Tracker left unchanged because it is open in Excel.
+14:49:19  INFO     Moved AUT015 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:19  INFO     Row 61 TCL001 (ESSEX MOTOR FACTORS BRAINTREE): sending TCL001 January 2027.xlsx as TCL001 January 2027.xlsx to matt@essexmotorfactors.com
+14:49:21  WARNING  Row 61 TCL001: sent. Tracker left unchanged because it is open in Excel.
+14:49:21  INFO     Moved TCL001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:21  INFO     Row 62 STO002 (STOCKWELL MOTOR ACCESSORIES): sending STO002 January 2027.xlsx as STO002 January 2027.xlsx to accounts@stockwellmotors.com
+14:49:22  WARNING  Row 62 STO002: sent. Tracker left unchanged because it is open in Excel.
+14:49:22  INFO     Moved STO002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:22  INFO     Row 63 ABC002 (Abergavenny Brake & Clutch Ltd.): sending ABC002 January 2027.xlsx as ABC002 January 2027.xlsx to info@abcmotorfactors.com
+14:49:23  WARNING  Row 63 ABC002: sent. Tracker left unchanged because it is open in Excel.
+14:49:23  INFO     Moved ABC002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:23  INFO     Row 65 DAL002 (DALY MOTOR SPARES LTD): sending DAL002 January 2027.xlsx as DAL002 January 2027.xlsx to pierce@dalymotorspares.co.uk
+14:49:24  WARNING  Row 65 DAL002: sent. Tracker left unchanged because it is open in Excel.
+14:49:24  INFO     Moved DAL002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:24  INFO     Row 70 UKB001 (UK4BC LTD): sending UKB001 January 2027.xlsx as UKB001 January 2027.xlsx to deanhorton@bars4cars.co.uk, stuartpeck@bars4cars.co.uk
+14:49:25  WARNING  Row 70 UKB001: sent. Tracker left unchanged because it is open in Excel.
+14:49:25  INFO     Moved UKB001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:25  INFO     Row 71 HMP001 (Highland Motor Parts): sending HMP001 January 2027.xlsx as HMP001 January 2027.xlsx to donald@highlandmotorparts.co.uk
+14:49:26  WARNING  Row 71 HMP001: sent. Tracker left unchanged because it is open in Excel.
+14:49:26  INFO     Moved HMP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:26  INFO     Row 74 KNS001 (KNS AUTOMOTIVE): sending KNS001 January 2027.xlsx as KNS001 January 2027.xlsx to kr@knsautomotive.com, carol@knsautomotive.com
+14:49:28  WARNING  Row 74 KNS001: sent. Tracker left unchanged because it is open in Excel.
+14:49:28  INFO     Moved KNS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:28  INFO     Row 75 VPA002 (VPA DISTRIBUTION LTD): sending VPA002 January 2027.xlsx as VPA002 January 2027.xlsx to charlie@vpadistribution.com
+14:49:29  WARNING  Row 75 VPA002: sent. Tracker left unchanged because it is open in Excel.
+14:49:29  INFO     Moved VPA002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:29  INFO     Row 76 APE001 (Autoparts): sending APE001 MDD001 January 2027.xlsx as APE001 January 2027.xlsx to Steven.McKenzie@arnoldclark.com
+14:49:30  WARNING  Row 76 APE001: sent. Tracker left unchanged because it is open in Excel.
+14:49:30  INFO     APE001 MDD001 January 2027.xlsx is still needed by MDD001. Left it in Ready to send.
+14:49:30  INFO     Row 78 FCC002 (1ST CALL CAR PARTS LTD): sending FCC002 January 2027.xlsx as FCC002 January 2027.xlsx to martin1stcall@yahoo.co.uk
+14:49:31  WARNING  Row 78 FCC002: sent. Tracker left unchanged because it is open in Excel.
+14:49:31  INFO     Moved FCC002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:31  INFO     Row 80 AZL001 (AUTOZONE LIMITED): sending AZL001 January 2027.xlsx as AZL001 January 2027.xlsx to vish@autozoneltd.co.uk
+14:49:32  WARNING  Row 80 AZL001: sent. Tracker left unchanged because it is open in Excel.
+14:49:32  INFO     Moved AZL001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:32  INFO     Row 81 VAL002 (VITUS AUTO LTD): sending VAL002 January 2027.xlsx as VAL002 January 2027.xlsx to bfcauto@yahoo.co.uk
+14:49:33  WARNING  Row 81 VAL002: sent. Tracker left unchanged because it is open in Excel.
+14:49:33  INFO     Moved VAL002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:33  INFO     Row 82 BUT001 (BUTLERS AUTOMOTIVE LTD): sending LUL001 BUT001 January 2027.xlsx as BUT001 January 2027.xlsx to michaelacoyle@butlersautomotive.co.uk
+14:49:34  WARNING  Row 82 BUT001: sent. Tracker left unchanged because it is open in Excel.
+14:49:34  INFO     Moved LUL001 BUT001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:34  INFO     Row 83 DAF001 (D.A FACTORS DUNDEE): sending DAF001 January 2027.xlsx as DAF001 January 2027.xlsx to scott@dafactors.co.uk
+14:49:35  WARNING  Row 83 DAF001: sent. Tracker left unchanged because it is open in Excel.
+14:49:35  INFO     Moved DAF001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:35  INFO     Row 91 AAP001 (ANDY'S AUTO PARTS): sending AAP001 January 2027.xlsx as AAP001 January 2027.xlsx to kurtaap@outlook.com
+14:49:36  WARNING  Row 91 AAP001: sent. Tracker left unchanged because it is open in Excel.
+14:49:37  INFO     Moved AAP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:37  INFO     Row 93 EMM001 (E & M MOTOR FACTORS LTD): sending EMM001 January 2027.xlsx as EMM001 January 2027.xlsx to edryd@eandmmotorfactors.co.uk
+14:49:38  WARNING  Row 93 EMM001: sent. Tracker left unchanged because it is open in Excel.
+14:49:38  INFO     Moved EMM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:38  INFO     Row 94 ECP008 (ENGINE CARE PARTS LIMITED): sending ECP008 January 2027.xlsx as ECP008 January 2027.xlsx to sales@enginecareparts.com
+14:49:39  WARNING  Row 94 ECP008: sent. Tracker left unchanged because it is open in Excel.
+14:49:39  INFO     Moved ECP008 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:39  INFO     Row 97 AZA001 (A-Z AUTO SPARES LTD): sending AZA001 January 2027.xlsx as AZA001 January 2027.xlsx to urshna@hotmail.com
+14:49:40  WARNING  Row 97 AZA001: sent. Tracker left unchanged because it is open in Excel.
+14:49:40  INFO     Moved AZA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:40  INFO     Row 98 RPM001 (RPMS AUTO PARTS LTD): sending RPM001 January 2027.xlsx as RPM001 January 2027.xlsx to rpmssales@gmail.com
+14:49:41  WARNING  Row 98 RPM001: sent. Tracker left unchanged because it is open in Excel.
+14:49:41  INFO     Moved RPM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:41  INFO     Row 99 LTM001 (L.T. MOTOR SUPPLIES): sending LTM001 January 2027.xlsx as LTM001 January 2027.xlsx to shop@ltmotorsupplies.com
+14:49:42  WARNING  Row 99 LTM001: sent. Tracker left unchanged because it is open in Excel.
+14:49:42  INFO     Moved LTM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:42  INFO     Row 101 JRM001 (JOHN RICKARD MOTOR FACTORS LTD): sending JRM001 January 2027.xlsx as JRM001 January 2027.xlsx to jrms.johnrickard@autonetplus.co.uk
+14:49:43  WARNING  Row 101 JRM001: sent. Tracker left unchanged because it is open in Excel.
+14:49:43  INFO     Moved JRM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:43  INFO     Row 105 EMP002 (Euro Motaparts Shropshire): sending EMP002 January 2027.xlsx as EMP002 January 2027.xlsx to sg.euromotaparts@gmail.com
+14:49:44  WARNING  Row 105 EMP002: sent. Tracker left unchanged because it is open in Excel.
+14:49:44  INFO     Moved EMP002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:44  INFO     Row 108 JMA001 (JOHN MORGAN AUTOPARTS): sending JMA001 January 2027.xlsx as JMA001 January 2027.xlsx to purchaseledger@johnmorgan-autoparts.co.uk
+14:49:46  WARNING  Row 108 JMA001: sent. Tracker left unchanged because it is open in Excel.
+14:49:46  INFO     Moved JMA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:46  INFO     Row 110 MDD001 (MIDWEST (DIAMOND DISTRIBUTION) WOLVERHAMPTON): sending APE001 MDD001 January 2027.xlsx as MDD001 January 2027.xlsx to linda@midwestmotorfactors.com, accounts3@arnoldclark.com
+14:49:47  WARNING  Row 110 MDD001: sent. Tracker left unchanged because it is open in Excel.
+14:49:47  INFO     Moved APE001 MDD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:47  INFO     Row 115 PPL002 (PRO - PARTS LTD): sending PPL002 January 2027.xlsx as PPL002 January 2027.xlsx to grahamproparts@hotmail.co.uk
+14:49:48  WARNING  Row 115 PPL002: sent. Tracker left unchanged because it is open in Excel.
+14:49:48  INFO     Moved PPL002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:48  INFO     Row 116 LEC002 (LYMM ENGINE COMPONENTS): sending LEC002 January 2027.xlsx as LEC002 January 2027.xlsx to sales@lymmengineparts.co.uk
+14:49:49  WARNING  Row 116 LEC002: sent. Tracker left unchanged because it is open in Excel.
+14:49:49  INFO     Moved LEC002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:49  INFO     Row 117 GML001 (GML): sending GML001 January 2027.xlsx as GML001 January 2027.xlsx to GMLAUTOMOTIVE@OUTLOOK.COM
+14:49:50  WARNING  Row 117 GML001: sent. Tracker left unchanged because it is open in Excel.
+14:49:50  INFO     Moved GML001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:50  INFO     Row 118 VCP004 (VALUE CAR PARTS DISTRIBUTION LTD (FINCHLEY)): sending VCP002 January 2027.xlsx as VCP004 January 2027.xlsx to avch03@gmail.com
+14:49:51  WARNING  Row 118 VCP004: sent. Tracker left unchanged because it is open in Excel.
+14:49:51  INFO     Moved VCP002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:51  INFO     Row 121 CAP005 (CENTRAL AUTO PARTS): sending CAP005 January 2027.xlsx as CAP005 January 2027.xlsx to kalli@centralautoparts.co.uk, accounts@centralautoparts.co.uk
+14:49:52  WARNING  Row 121 CAP005: sent. Tracker left unchanged because it is open in Excel.
+14:49:52  INFO     Moved CAP005 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:52  INFO     Row 122 CCA002 (CLARKINS CAR ACCESSORIES): sending CCA002 January 2027.xlsx as CCA002 January 2027.xlsx to info@clarkins.co.uk
+14:49:53  WARNING  Row 122 CCA002: sent. Tracker left unchanged because it is open in Excel.
+14:49:53  INFO     Moved CCA002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:53  INFO     Row 132 TET002 (TETROSYL LIMITED): sending MWR001 January 2027.xlsx as TET002 January 2027.xlsx to accounts@tetrosylexpress.com
+14:49:54  WARNING  Row 132 TET002: sent. Tracker left unchanged because it is open in Excel.
+14:49:54  INFO     Moved MWR001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:49:54  INFO     Finished. Sent 52 email(s). Tracker rows stamped: 0.
+12:29:40  INFO     Nothing to send. No rows with Ready = Y and a blank Date Sent.
+12:32:29  INFO     Found 115 row(s) with Ready = Y and no Date Sent.
+12:32:29  INFO     Sending from kwestfield@bgautomotive.co.uk.
+12:32:29  INFO     Row 151 ALC002 (A & L COMPONENTS): sending ALC002 January 2027.xlsx as ALC002 January 2027.xlsx to a.leadbetter@btconnect.com
+12:32:31  INFO     Row 151 ALC002: Date Sent set to 10/12/2026.
+12:32:31  INFO     Moved ALC002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:31  INFO     Row 140 AMF004 (AAUK LV LTD): sending AMF004 January 2027.xlsx as AMF004 January 2027.xlsx to d.johnson@allianceautomotive.co.uk
+12:32:32  INFO     Row 140 AMF004: Date Sent set to 10/12/2026.
+12:32:32  INFO     Moved AMF004 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:32  INFO     Row 126 APW001 (AUTO PARTS WALSALL LTD): sending APW001 January 2027.xlsx as APW001 January 2027.xlsx to info@autopartswalsall.co.uk
+12:32:34  INFO     Row 126 APW001: Date Sent set to 10/12/2026.
+12:32:34  INFO     Moved APW001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:34  INFO     Row 137 BAR001 (BARNET MOTOR FACTORS): sending BAR001 January 2027.xlsx as BAR001 January 2027.xlsx to nickchristou10@hotmail.com
+12:32:35  INFO     Row 137 BAR001: Date Sent set to 10/12/2026.
+12:32:35  INFO     Moved BAR001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:35  INFO     Row 129 BMS007 (BEESTON MOTORSPARES LTD): sending BMS007 January 2027.xlsx as BMS007 January 2027.xlsx to bmsorders@outlook.com
+12:32:36  INFO     Row 129 BMS007: Date Sent set to 10/12/2026.
+12:32:36  INFO     Moved BMS007 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:36  INFO     Row 152 CMF004 (CALDWELL MOTOR FACTORS OMAGH): sending CMF004 January 2027.xlsx as CMF004 January 2027.xlsx to CALDWELLMOTORFACTORS@YAHOO.CO.UK
+12:32:38  INFO     Row 152 CMF004: Date Sent set to 10/12/2026.
+12:32:38  INFO     Moved CMF004 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:38  INFO     Row 133 COV001 (COVENTRY MOTOR FACTORS): sending COV001 January 2027.xlsx as COV001 January 2027.xlsx to rob@coventrymotorfactors.co.uk
+12:32:39  INFO     Row 133 COV001: Date Sent set to 10/12/2026.
+12:32:39  INFO     Moved COV001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:39  INFO     Row 169 DMS002 (DOUGLAS MOTOR SPARES): sending DMS002 January 2027.xlsx as DMS002 January 2027.xlsx to douglasmotorspares@hotmail.com
+12:32:40  INFO     Row 169 DMS002: Date Sent set to 10/12/2026.
+12:32:40  INFO     Moved DMS002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:40  INFO     Row 143 ECP001 (Euro Car Parts): sending ECP001 January 2027.xlsx as ECP001 January 2027.xlsx to peter.wilding@eurocarparts.com
+12:32:41  INFO     Row 143 ECP001: Date Sent set to 10/12/2026.
+12:32:41  INFO     Moved ECP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:41  INFO     Row 163 GLO001 (GLOBAL TECHNOLOGIES INT INC): sending GLO001 January 2027.xlsx as GLO001 January 2027.xlsx to matt@gti-group.co.uk
+12:32:43  INFO     Row 163 GLO001: Date Sent set to 10/12/2026.
+12:32:43  INFO     Moved GLO001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:43  INFO     Row 179 HOT001 (HOTBRAY LTD): sending HOT001 January 2027.xlsx as HOT001 January 2027.xlsx to hemanthk@hotbray.net
+12:32:43  INFO     Row 179 HOT001: Date Sent set to 10/12/2026.
+12:32:43  INFO     Moved HOT001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:43  INFO     Row 177 HPC001 (VW HERITAGE PARTS CENTRE LTD): sending HPC001 January 2027.xlsx as HPC001 January 2027.xlsx to sphillips@heritagepartscentre.com
+12:32:45  INFO     Row 177 HPC001: Date Sent set to 10/12/2026.
+12:32:45  INFO     Moved HPC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:45  INFO     Row 147 JAP004 (JFR AUTO PARTS LTD): sending JAP004 January 2027.xlsx as JAP004 January 2027.xlsx to jfrautopartsltd@gmail.com
+12:32:46  INFO     Row 147 JAP004: Date Sent set to 10/12/2026.
+12:32:46  INFO     Moved JAP004 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:46  INFO     Row 125 JNS001 (JNS MOTORSPARES): sending JNS001 January 2027.xlsx as JNS001 January 2027.xlsx to MSHAID@GMAIL.COM
+12:32:47  INFO     Row 125 JNS001: Date Sent set to 10/12/2026.
+12:32:47  INFO     Moved JNS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:47  INFO     Row 167 KCO001 (KING COMPONENTS LTD): sending KCO001 January 2027.xlsx as KCO001 January 2027.xlsx to david@kingcomponents.co.uk
+12:32:48  INFO     Row 167 KCO001: Date Sent set to 10/12/2026.
+12:32:48  INFO     Moved KCO001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:48  INFO     Row 148 MLA002 (MIDLAND AUTOCARE LTD): sending MLA002 January 2027.xlsx as MLA002 January 2027.xlsx to sales@midlandautocare.co.uk
+12:32:50  INFO     Row 148 MLA002: Date Sent set to 10/12/2026.
+12:32:50  INFO     Moved MLA002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:50  INFO     Row 123 NAP001 (National Autoparts): sending NAP001 January 2027.xlsx as NAP001 January 2027.xlsx to johno@nationalautoparts.ie
+12:32:51  INFO     Row 123 NAP001: Date Sent set to 10/12/2026.
+12:32:51  INFO     Moved NAP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:51  INFO     Row 197 RIM001 (RIMMER BROS LTD): sending RIM001 January 2027.xlsx as RIM001 January 2027.xlsx to tracey.kemp@rimmerbros.com
+12:32:51  INFO     Row 197 RIM001: Date Sent set to 10/12/2026.
+12:32:51  INFO     Moved RIM001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:51  INFO     Row 150 RSL001 (RED STELLA LTD): sending RSL001 January 2027.xlsx as RSL001 January 2027.xlsx to redstellaltd@yahoo.co.uk
+12:32:53  INFO     Row 150 RSL001: Date Sent set to 10/12/2026.
+12:32:53  INFO     Moved RSL001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:53  INFO     Row 149 SAS020 (SUPER AUTO SAVER): sending SAS020 January 2027.xlsx as SAS020 January 2027.xlsx to superautosaver@hotmail.co.uk
+12:32:54  INFO     Row 149 SAS020: Date Sent set to 10/12/2026.
+12:32:54  INFO     Moved SAS020 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:54  INFO     Row 128 SEW001 (SEWELLS CAR PARTS LTD): sending SEW001 January 2027.xlsx as SEW001 January 2027.xlsx to sewellscarparts@gmail.com
+12:32:55  INFO     Row 128 SEW001: Date Sent set to 10/12/2026.
+12:32:55  INFO     Moved SEW001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:55  INFO     Row 145 WBS001 (WHEELSBROOK SERVICES): sending WBS001 January 2027.xlsx as WBS001 January 2027.xlsx to info@wheelsbrook.co.uk
+12:32:57  INFO     Row 145 WBS001: Date Sent set to 10/12/2026.
+12:32:57  INFO     Moved WBS001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:57  INFO     Row 138 WMF002 (WHEELS MOTOR FACTORS): sending WMF002 January 2027.xlsx as WMF002 January 2027.xlsx to mayoor@wheelsmotorfactors.com
+12:32:58  INFO     Row 138 WMF002: Date Sent set to 10/12/2026.
+12:32:58  INFO     Moved WMF002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:32:58  INFO     Finished. Sent 23 email(s). Tracker rows stamped: 23.
+12:41:55  INFO     Found 92 row(s) with Ready = Y and no Date Sent.
+12:41:56  INFO     Sending from kwestfield@bgautomotive.co.uk.
+12:41:56  INFO     Row 153 CPE002 (CAR PARTS EXPRESS): sending D Band January 2027.xlsx as CPE002 January 2027.xlsx to cpxlimited@gmail.com
+12:41:57  INFO     Row 153 CPE002: Date Sent set to 10/12/2026.
+12:41:57  INFO     D Band January 2027.xlsx is still needed by NCP001, ASC002, REL001, PRO006, ABL002, DMS001, THO001, LAR001, ABM001, VAU001, LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:41:57  INFO     Row 154 NCP001 (NAMI CAR PARTS LTD): sending D Band January 2027.xlsx as NCP001 January 2027.xlsx to namicarparts@gmail.com
+12:41:57  INFO     Row 154 NCP001: Date Sent set to 10/12/2026.
+12:41:57  INFO     D Band January 2027.xlsx is still needed by ASC002, REL001, PRO006, ABL002, DMS001, THO001, LAR001, ABM001, VAU001, LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:41:57  INFO     Row 156 ASC002 (ALAN SKUSE CAR, VAN & TRUCK PARTS LTD): sending D Band January 2027.xlsx as ASC002 January 2027.xlsx to accounts@alanskuse.co.uk
+12:41:58  INFO     Row 156 ASC002: Date Sent set to 10/12/2026.
+12:41:58  INFO     D Band January 2027.xlsx is still needed by REL001, PRO006, ABL002, DMS001, THO001, LAR001, ABM001, VAU001, LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:41:58  INFO     Row 157 REL001 (RELIANCE AUTOMOTIVE LTD): sending D Band January 2027.xlsx as REL001 January 2027.xlsx to relianceautomotiveltd@gmail.com
+12:41:58  INFO     Row 157 REL001: Date Sent set to 10/12/2026.
+12:41:58  INFO     D Band January 2027.xlsx is still needed by PRO006, ABL002, DMS001, THO001, LAR001, ABM001, VAU001, LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:41:58  INFO     Row 160 PRO006 (Protec Autospares Ltd): sending D Band January 2027.xlsx as PRO006 January 2027.xlsx to frank@protecauto.ie
+12:41:59  INFO     Row 160 PRO006: Date Sent set to 10/12/2026.
+12:41:59  INFO     D Band January 2027.xlsx is still needed by ABL002, DMS001, THO001, LAR001, ABM001, VAU001, LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:41:59  INFO     Row 161 ABL002 (AUTOBITS LTD): sending D Band January 2027.xlsx as ABL002 January 2027.xlsx to autobitsltd@btconnect.com
+12:41:59  INFO     Row 161 ABL002: Date Sent set to 10/12/2026.
+12:41:59  INFO     D Band January 2027.xlsx is still needed by DMS001, THO001, LAR001, ABM001, VAU001, LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:41:59  INFO     Row 162 DMS001 (DIRECT MOTOR SPARES): sending D Band January 2027.xlsx as DMS001 January 2027.xlsx to directmspares@aol.com
+12:41:59  INFO     Row 162 DMS001: Date Sent set to 10/12/2026.
+12:41:59  INFO     D Band January 2027.xlsx is still needed by THO001, LAR001, ABM001, VAU001, LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:41:59  INFO     Row 164 THO001 (THOMSONS MOTOR FACTORS): sending D Band January 2027.xlsx as THO001 January 2027.xlsx to thomsons.motorfactors@gmail.com
+12:42:00  INFO     Row 164 THO001: Date Sent set to 10/12/2026.
+12:42:00  INFO     D Band January 2027.xlsx is still needed by LAR001, ABM001, VAU001, LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:00  INFO     Row 166 LAR001 (L&R MOTOR PARTS): sending D Band January 2027.xlsx as LAR001 January 2027.xlsx to landrmotorparts@btconnect.com
+12:42:00  INFO     Row 166 LAR001: Date Sent set to 10/12/2026.
+12:42:00  INFO     D Band January 2027.xlsx is still needed by ABM001, VAU001, LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:00  INFO     Row 168 ABM001 (ABM MOTOR FACTORS): sending D Band January 2027.xlsx as ABM001 January 2027.xlsx to nigelosborne61@gmail.com
+12:42:01  INFO     Row 168 ABM001: Date Sent set to 10/12/2026.
+12:42:01  INFO     D Band January 2027.xlsx is still needed by VAU001, LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:01  INFO     Row 174 VAU001 (VAUXCENTRE LTD): sending D Band January 2027.xlsx as VAU001 January 2027.xlsx to thevauxcentre@gmail.com
+12:42:01  INFO     Row 174 VAU001: Date Sent set to 10/12/2026.
+12:42:01  INFO     D Band January 2027.xlsx is still needed by LSC001, MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:01  INFO     Row 175 LSC001 (LEADER SPECIALIST COMPONENTS): sending D Band January 2027.xlsx as LSC001 January 2027.xlsx to danielle@leadercomponents.com
+12:42:01  INFO     Row 175 LSC001: Date Sent set to 10/12/2026.
+12:42:01  INFO     D Band January 2027.xlsx is still needed by MJA002, MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:01  INFO     Row 181 MJA002 (MJ AUTO PARTS): sending D Band January 2027.xlsx as MJA002 January 2027.xlsx to kurt@mjauto.parts
+12:42:02  INFO     Row 181 MJA002: Date Sent set to 10/12/2026.
+12:42:02  INFO     D Band January 2027.xlsx is still needed by MVC001, SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:02  INFO     Row 182 MVC001 (MIDLAND VEHICLE COMPONENTS LTD COVENTRY): sending D Band January 2027.xlsx as MVC001 January 2027.xlsx to rich@mvc.parts
+12:42:02  INFO     Row 182 MVC001: Date Sent set to 10/12/2026.
+12:42:02  INFO     D Band January 2027.xlsx is still needed by SES002, ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:02  INFO     Row 184 SES002 (SUSSEX ENGINE SUPPLIES): sending D Band January 2027.xlsx as SES002 January 2027.xlsx to sesltd17@hotmail.com
+12:42:03  INFO     Row 184 SES002: Date Sent set to 10/12/2026.
+12:42:03  INFO     D Band January 2027.xlsx is still needed by ORMF02, MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:03  INFO     Row 185 ORMF02 (OAK ROAD MOTOR FACTORS (REDCAR)): sending D Band January 2027.xlsx as ORMF02 January 2027.xlsx to oakroadsarah@gmail.com
+12:42:03  INFO     Row 185 ORMF02: Date Sent set to 10/12/2026.
+12:42:03  INFO     D Band January 2027.xlsx is still needed by MOF001, TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:03  INFO     Row 186 MOF001 (MOFFATTS MOTOR ACCESSORIES): sending D Band January 2027.xlsx as MOF001 January 2027.xlsx to moffatts@oliveshopping.com
+12:42:03  INFO     Row 186 MOF001: Date Sent set to 10/12/2026.
+12:42:03  INFO     D Band January 2027.xlsx is still needed by TAA001, PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:03  INFO     Row 187 TAA001 (TRIANGULAR AUTOS & AUDIO): sending D Band January 2027.xlsx as TAA001 January 2027.xlsx to t2uto@hotmail.co.uk
+12:42:04  INFO     Row 187 TAA001: Date Sent set to 10/12/2026.
+12:42:04  INFO     D Band January 2027.xlsx is still needed by PMD002, RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:04  INFO     Row 188 PMD002 (PART MASTER DIRECT LTD): sending D Band January 2027.xlsx as PMD002 January 2027.xlsx to ashraf.islam@partmasterdirect.com
+12:42:04  INFO     Row 188 PMD002: Date Sent set to 10/12/2026.
+12:42:04  INFO     D Band January 2027.xlsx is still needed by RMP001, DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:04  INFO     Row 189 RMP001 (RAWLINS MOTOR PARTS LIMITED): sending D Band January 2027.xlsx as RMP001 January 2027.xlsx to rmp_ltd@hotmail.com
+12:42:05  INFO     Row 189 RMP001: Date Sent set to 10/12/2026.
+12:42:05  INFO     D Band January 2027.xlsx is still needed by DOP001, MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:05  INFO     Row 190 DOP001 (DODGSON'S OF PRESTON LTD): sending D Band January 2027.xlsx as DOP001 January 2027.xlsx to dodgsonsofpreston@hotmail.co.uk
+12:42:05  INFO     Row 190 DOP001: Date Sent set to 10/12/2026.
+12:42:05  INFO     D Band January 2027.xlsx is still needed by MCS001, LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:05  INFO     Row 191 MCS001 (MIDLAND CAR SPARES LTD): sending D Band January 2027.xlsx as MCS001 January 2027.xlsx to midlandcarspares@gmail.com
+12:42:06  INFO     Row 191 MCS001: Date Sent set to 10/12/2026.
+12:42:06  INFO     D Band January 2027.xlsx is still needed by LRM001, MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:06  INFO     Row 192 LRM001 (LOVEROCK MOTOR PARTS): sending D Band January 2027.xlsx as LRM001 January 2027.xlsx to jon@loverockmotorparts.co.uk
+12:42:06  INFO     Row 192 LRM001: Date Sent set to 10/12/2026.
+12:42:06  INFO     D Band January 2027.xlsx is still needed by MMS001, ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:06  INFO     Row 195 MMS001 (MELKSHAM MOTOR SPARES Melksham): sending D Band January 2027.xlsx as MMS001 January 2027.xlsx to Jamie@melkshamuk.com
+12:42:07  INFO     Row 195 MMS001: Date Sent set to 10/12/2026.
+12:42:07  INFO     D Band January 2027.xlsx is still needed by ELF001, APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:07  INFO     Row 200 ELF001 (Ernie Le Feuvre Ltd): sending D Band January 2027.xlsx as ELF001 January 2027.xlsx to accounts@ernies.je
+12:42:07  INFO     Row 200 ELF001: Date Sent set to 10/12/2026.
+12:42:07  INFO     D Band January 2027.xlsx is still needed by APC001, ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:07  INFO     Row 201 APC001 (AUTOPARTS CUMBRIA LTD): sending D Band January 2027.xlsx as APC001 January 2027.xlsx to trevor@autopartscumbria.co.uk
+12:42:08  INFO     Row 201 APC001: Date Sent set to 10/12/2026.
+12:42:08  INFO     D Band January 2027.xlsx is still needed by ACB001, STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:08  INFO     Row 202 ACB001 (AUTO CARE LTD): sending D Band January 2027.xlsx as ACB001 January 2027.xlsx to phil@auto-care.co.uk
+12:42:08  INFO     Row 202 ACB001: Date Sent set to 10/12/2026.
+12:42:08  INFO     D Band January 2027.xlsx is still needed by STE003, TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:08  INFO     Row 203 STE003 (STECHFORD AUTO SPARES): sending D Band January 2027.xlsx as STE003 January 2027.xlsx to msjalaf@gmail.com
+12:42:08  INFO     Row 203 STE003: Date Sent set to 10/12/2026.
+12:42:08  INFO     D Band January 2027.xlsx is still needed by TMS021, RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:08  INFO     Row 204 TMS021 (TMS AUTOPARTS): sending D Band January 2027.xlsx as TMS021 January 2027.xlsx to admin@tmsautoparts.co.uk
+12:42:09  INFO     Row 204 TMS021: Date Sent set to 10/12/2026.
+12:42:09  INFO     D Band January 2027.xlsx is still needed by RMF004, YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:09  INFO     Row 209 RMF004 (ROMSEY MOTOR FACTORS): sending D Band January 2027.xlsx as RMF004 January 2027.xlsx to sales@romseymotorfactors.co.uk
+12:42:09  INFO     Row 209 RMF004: Date Sent set to 10/12/2026.
+12:42:09  INFO     D Band January 2027.xlsx is still needed by YEO001, LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:09  INFO     Row 210 YEO001 (YEOVIL MOTOR FACTORS): sending D Band January 2027.xlsx as YEO001 January 2027.xlsx to accounts@yeovilmotorfactors.co.uk
+12:42:10  INFO     Row 210 YEO001: Date Sent set to 10/12/2026.
+12:42:10  INFO     D Band January 2027.xlsx is still needed by LMDC01, RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:10  INFO     Row 211 LMDC01 (LANGLEY M.D.C. LTD): sending D Band January 2027.xlsx as LMDC01 January 2027.xlsx to langleymdc@gmail.com
+12:42:10  INFO     Row 211 LMDC01: Date Sent set to 10/12/2026.
+12:42:10  INFO     D Band January 2027.xlsx is still needed by RMC001, ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:10  INFO     Row 212 RMC001 (REPLACEMENT MOTOR COMPONENTS LTD): sending D Band January 2027.xlsx as RMC001 January 2027.xlsx to steve@rmcpartsdirect.co.uk
+12:42:11  INFO     Row 212 RMC001: Date Sent set to 10/12/2026.
+12:42:11  INFO     D Band January 2027.xlsx is still needed by ZAK001, EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:11  INFO     Row 213 ZAK001 (ZAK AUTOPARTS): sending D Band January 2027.xlsx as ZAK001 January 2027.xlsx to mmzakautosltd@hotmail.co.uk
+12:42:11  INFO     Row 213 ZAK001: Date Sent set to 10/12/2026.
+12:42:11  INFO     D Band January 2027.xlsx is still needed by EAP001, SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:11  INFO     Row 215 EAP001 (Eclipse Auto Parts): sending D Band January 2027.xlsx as EAP001 January 2027.xlsx to info@eclipseautoparts.com
+12:42:12  INFO     Row 215 EAP001: Date Sent set to 10/12/2026.
+12:42:12  INFO     D Band January 2027.xlsx is still needed by SAL004, WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:12  INFO     Row 218 SAL004 (SEAFORTH AUTO PARTS LTD): sending D Band January 2027.xlsx as SAL004 January 2027.xlsx to seaforthautoparts@gmail.com
+12:42:12  INFO     Row 218 SAL004: Date Sent set to 10/12/2026.
+12:42:12  INFO     D Band January 2027.xlsx is still needed by WAV001, MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:12  INFO     Row 219 WAV001 (Waverley Auto Services): sending D Band January 2027.xlsx as WAV001 January 2027.xlsx to waverleyautos@hotmail.com
+12:42:12  INFO     Row 219 WAV001: Date Sent set to 10/12/2026.
+12:42:12  INFO     D Band January 2027.xlsx is still needed by MFB001, NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:12  INFO     Row 220 MFB001 (MOTAFACTORS BIRMINGHAM LTD): sending D Band January 2027.xlsx as MFB001 January 2027.xlsx to markmotafactors@gmail.com
+12:42:13  INFO     Row 220 MFB001: Date Sent set to 10/12/2026.
+12:42:13  INFO     D Band January 2027.xlsx is still needed by NMF003, TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:13  INFO     Row 223 NMF003 (NEEPSEND MOTOR FACTORS): sending D Band January 2027.xlsx as NMF003 January 2027.xlsx to neepsend@gmail.com
+12:42:13  INFO     Row 223 NMF003: Date Sent set to 10/12/2026.
+12:42:13  INFO     D Band January 2027.xlsx is still needed by TAP001, SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:13  INFO     Row 224 TAP001 (TITAN AUTO PARTS LRD): sending D Band January 2027.xlsx as TAP001 January 2027.xlsx to accounts@titanautoparts.co.uk
+12:42:14  INFO     Row 224 TAP001: Date Sent set to 10/12/2026.
+12:42:14  INFO     D Band January 2027.xlsx is still needed by SYN001, GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:14  INFO     Row 225 SYN001 (Syncro Motor Factors Ltd): sending D Band January 2027.xlsx as SYN001 January 2027.xlsx to shaun@syncromotorfactors.com
+12:42:14  INFO     Row 225 SYN001: Date Sent set to 10/12/2026.
+12:42:14  INFO     D Band January 2027.xlsx is still needed by GIV001, DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:14  INFO     Row 226 GIV001 (GIVRAN AUTOPARTS NEWRY): sending D Band January 2027.xlsx as GIV001 January 2027.xlsx to martin@givranautoparts.co.uk
+12:42:14  INFO     Row 226 GIV001: Date Sent set to 10/12/2026.
+12:42:14  INFO     D Band January 2027.xlsx is still needed by DSD001, CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:14  INFO     Row 227 DSD001 (R S Parkin LTD T/A Darkside Developments): sending D Band January 2027.xlsx as DSD001 January 2027.xlsx to dispatch@darksidedevelopments.co.uk
+12:42:15  INFO     Row 227 DSD001: Date Sent set to 10/12/2026.
+12:42:15  INFO     D Band January 2027.xlsx is still needed by CHL001, APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:15  INFO     Row 228 CHL001 (CHALMERS WHOLESALERS LTD): sending D Band January 2027.xlsx as CHL001 January 2027.xlsx to chalmersltd@hotmail.co.uk
+12:42:16  INFO     Row 228 CHL001: Date Sent set to 10/12/2026.
+12:42:16  INFO     D Band January 2027.xlsx is still needed by APD024, MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:16  INFO     Row 229 APD024 (AUTOPARTZ DISTRIBUTION LTD): sending D Band January 2027.xlsx as APD024 January 2027.xlsx to imran@autopartzdistributionltd.co.uk
+12:42:16  INFO     Row 229 APD024: Date Sent set to 10/12/2026.
+12:42:16  INFO     D Band January 2027.xlsx is still needed by MDL001, ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:16  INFO     Row 233 MDL001 (MDL PARTS UK LTD): sending D Band January 2027.xlsx as MDL001 January 2027.xlsx to ABID@MDLAUTOPARTS.CO.UK
+12:42:17  INFO     Row 233 MDL001: Date Sent set to 10/12/2026.
+12:42:17  INFO     D Band January 2027.xlsx is still needed by ADV003, BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:17  INFO     Row 236 ADV003 (ADVANCE AUTOPARTS): sending D Band January 2027.xlsx as ADV003 January 2027.xlsx to steve@advanceautoparts.co.uk
+12:42:17  INFO     Row 236 ADV003: Date Sent set to 10/12/2026.
+12:42:17  INFO     D Band January 2027.xlsx is still needed by BUL001, MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:17  INFO     Row 238 BUL001 (CCS BULLDOG LTD): sending D Band January 2027.xlsx as BUL001 January 2027.xlsx to GILL@CCSBULLDOG.CO.UK
+12:42:17  INFO     Row 238 BUL001: Date Sent set to 10/12/2026.
+12:42:17  INFO     D Band January 2027.xlsx is still needed by MPM001, SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:17  INFO     Row 240 MPM001 (middlepeak motor factors ltd): sending D Band January 2027.xlsx as MPM001 January 2027.xlsx to middlepeak@hotmail.co.uk
+12:42:18  INFO     Row 240 MPM001: Date Sent set to 10/12/2026.
+12:42:18  INFO     D Band January 2027.xlsx is still needed by SPE001, MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:18  INFO     Row 241 SPE001 (SPEEDO CAR PARTS LTD): sending D Band January 2027.xlsx as SPE001 January 2027.xlsx to sales@speedocarparts.co.uk
+12:42:18  INFO     Row 241 SPE001: Date Sent set to 10/12/2026.
+12:42:18  INFO     D Band January 2027.xlsx is still needed by MPB001, TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:18  INFO     Row 242 MPB001 (MASTERPARTS (BELLSHILL) LIMITED): sending D Band January 2027.xlsx as MPB001 January 2027.xlsx to steve.masterparts@live.co.uk
+12:42:19  INFO     Row 242 MPB001: Date Sent set to 10/12/2026.
+12:42:19  INFO     D Band January 2027.xlsx is still needed by TSM001, PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:19  INFO     Row 244 TSM001 (T & S MOTOR FACTORS (LIVERPOOL) LTD): sending D Band January 2027.xlsx as TSM001 January 2027.xlsx to PeterTrimarco@tsmotorfactors.co.uk
+12:42:19  INFO     Row 244 TSM001: Date Sent set to 10/12/2026.
+12:42:19  INFO     D Band January 2027.xlsx is still needed by PAR003, AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:19  INFO     Row 245 PAR003 (PARRS MOTOR SPARES LTD): sending D Band January 2027.xlsx as PAR003 January 2027.xlsx to sales@parrsmotorspares.co.uk
+12:42:19  INFO     Row 245 PAR003: Date Sent set to 10/12/2026.
+12:42:19  INFO     D Band January 2027.xlsx is still needed by AMP001, CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:19  INFO     Row 246 AMP001 (AM CAR PARTS LIMITED): sending D Band January 2027.xlsx as AMP001 January 2027.xlsx to sales@amcarparts.co.uk
+12:42:20  INFO     Row 246 AMP001: Date Sent set to 10/12/2026.
+12:42:20  INFO     D Band January 2027.xlsx is still needed by CCL001, CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:20  INFO     Row 247 CCL001 (COMPONENT CENTRE LTD ROTHERHAM): sending D Band January 2027.xlsx as CCL001 January 2027.xlsx to accounts@samraparts.com
+12:42:20  INFO     Row 247 CCL001: Date Sent set to 10/12/2026.
+12:42:20  INFO     D Band January 2027.xlsx is still needed by CA001, SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:20  INFO     Row 248 CA001 (CAR & TRUCK): sending D Band January 2027.xlsx as CA001 January 2027.xlsx to denisej@car-truck.co.uk
+12:42:21  INFO     Row 248 CA001: Date Sent set to 10/12/2026.
+12:42:21  INFO     D Band January 2027.xlsx is still needed by SCE001, EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:21  INFO     Row 249 SCE001 (SMARTCARZ (EUROPE) LTD): sending D Band January 2027.xlsx as SCE001 January 2027.xlsx to harun@smartcarz.eu
+12:42:21  INFO     Row 249 SCE001: Date Sent set to 10/12/2026.
+12:42:21  INFO     D Band January 2027.xlsx is still needed by EEP001, KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:21  INFO     Row 250 EEP001 (EXPRESS ENGINE PARTS): sending D Band January 2027.xlsx as EEP001 January 2027.xlsx to expengteesside@gmail.com
+12:42:22  INFO     Row 250 EEP001: Date Sent set to 10/12/2026.
+12:42:22  INFO     D Band January 2027.xlsx is still needed by KMC001, ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:22  INFO     Row 251 KMC001 (KASHMIR MOTOR CENTER BURNLEY): sending D Band January 2027.xlsx as KMC001 January 2027.xlsx to KASHMIRMOTORCENTRE@OUTLOOK.COM
+12:42:22  INFO     Row 251 KMC001: Date Sent set to 10/12/2026.
+12:42:22  INFO     D Band January 2027.xlsx is still needed by ATJ001, DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:22  INFO     Row 255 ATJ001 (AT Johnson): sending D Band January 2027.xlsx as ATJ001 January 2027.xlsx to sean.atjohnson@yahoo.co.uk
+12:42:23  INFO     Row 255 ATJ001: Date Sent set to 10/12/2026.
+12:42:23  INFO     D Band January 2027.xlsx is still needed by DDC001, CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:23  INFO     Row 256 DDC001 (DDC AUTO SERVICES LTD): sending D Band January 2027.xlsx as DDC001 January 2027.xlsx to ddcautoservices@gmail.com
+12:42:23  INFO     Row 256 DDC001: Date Sent set to 10/12/2026.
+12:42:23  INFO     D Band January 2027.xlsx is still needed by CUT001, ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:23  INFO     Row 258 CUT001 (CUTAHURST LTD): sending D Band January 2027.xlsx as CUT001 January 2027.xlsx to jim@cutahurst.com
+12:42:23  INFO     Row 258 CUT001: Date Sent set to 10/12/2026.
+12:42:23  INFO     D Band January 2027.xlsx is still needed by ASW002, HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:23  INFO     Row 259 ASW002 (ASW MOTOR FACTORS): sending D Band January 2027.xlsx as ASW002 January 2027.xlsx to aswmotorfactors@googlemail.com
+12:42:24  INFO     Row 259 ASW002: Date Sent set to 10/12/2026.
+12:42:24  INFO     D Band January 2027.xlsx is still needed by HEA002, CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:24  INFO     Row 260 HEA002 (HEATON MOTORS CENTRE LTD): sending D Band January 2027.xlsx as HEA002 January 2027.xlsx to masoodamin03@hotmail.com
+12:42:24  INFO     Row 260 HEA002: Date Sent set to 10/12/2026.
+12:42:24  INFO     D Band January 2027.xlsx is still needed by CTY001, CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:24  INFO     Row 261 CTY001 (City motorfactors ltd): sending D Band January 2027.xlsx as CTY001 January 2027.xlsx to citymotorfactors@live.com
+12:42:25  INFO     Row 261 CTY001: Date Sent set to 10/12/2026.
+12:42:25  INFO     D Band January 2027.xlsx is still needed by CSL012, LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:25  INFO     Row 262 CSL012 (CAR SPECIALISTS LTD): sending D Band January 2027.xlsx as CSL012 January 2027.xlsx to carspltd2016@gmail.com
+12:42:25  INFO     Row 262 CSL012: Date Sent set to 10/12/2026.
+12:42:25  INFO     D Band January 2027.xlsx is still needed by LOW001, BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:25  INFO     Row 264 LOW001 (LOW KOST MOTOR SPARES LTD): sending D Band January 2027.xlsx as LOW001 January 2027.xlsx to info@lkms.co.uk
+12:42:26  INFO     Row 264 LOW001: Date Sent set to 10/12/2026.
+12:42:26  INFO     D Band January 2027.xlsx is still needed by BAB001, GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:26  INFO     Row 268 BAB001 (B&B COMPONENTS LTD): sending D Band January 2027.xlsx as BAB001 January 2027.xlsx to bandbcomponents@hotmail.co.uk
+12:42:26  INFO     Row 268 BAB001: Date Sent set to 10/12/2026.
+12:42:26  INFO     D Band January 2027.xlsx is still needed by GTS001, APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:26  INFO     Row 277 GTS001 (GTS Autoparts ltd): sending D Band January 2027.xlsx as GTS001 January 2027.xlsx to gtsautoparts427@gmail.com
+12:42:27  INFO     Row 277 GTS001: Date Sent set to 10/12/2026.
+12:42:27  INFO     D Band January 2027.xlsx is still needed by APL001, ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:27  INFO     Row 280 APL001 (AUTOPOST LTD): sending D Band January 2027.xlsx as APL001 January 2027.xlsx to sales@autopost.co.uk
+12:42:27  INFO     Row 280 APL001: Date Sent set to 10/12/2026.
+12:42:27  INFO     D Band January 2027.xlsx is still needed by ALF001, TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:27  INFO     Row 281 ALF001 (ALFASHOP LTD): sending D Band January 2027.xlsx as ALF001 January 2027.xlsx to accounts@alfashop.co.uk
+12:42:28  INFO     Row 281 ALF001: Date Sent set to 10/12/2026.
+12:42:28  INFO     D Band January 2027.xlsx is still needed by TMC002, ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:28  INFO     Row 283 TMC002 (TMC MOTOR PARTS LTD): sending D Band January 2027.xlsx as TMC002 January 2027.xlsx to kevinpchalmers@aol.com
+12:42:29  INFO     Row 283 TMC002: Date Sent set to 10/12/2026.
+12:42:29  INFO     D Band January 2027.xlsx is still needed by ACS002, LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:29  INFO     Row 286 ACS002 (AUTOMOTIVE COMPONENTS (SALOP) LTD): sending D Band January 2027.xlsx as ACS002 January 2027.xlsx to autocompnewport@yahoo.co.uk
+12:42:29  INFO     Row 286 ACS002: Date Sent set to 10/12/2026.
+12:42:29  INFO     D Band January 2027.xlsx is still needed by LCP001, MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:29  INFO     Row 287 LCP001 (LCP ENGINEERING CO LTD): sending D Band January 2027.xlsx as LCP001 January 2027.xlsx to purchase.accounts@lcp-automotive.co.uk
+12:42:30  INFO     Row 287 LCP001: Date Sent set to 10/12/2026.
+12:42:30  INFO     D Band January 2027.xlsx is still needed by MTP001, LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:30  INFO     Row 291 MTP001 (MASTRPART LTD): sending D Band January 2027.xlsx as MTP001 January 2027.xlsx to info@mastrpart.co.uk
+12:42:30  INFO     Row 291 MTP001: Date Sent set to 10/12/2026.
+12:42:30  INFO     D Band January 2027.xlsx is still needed by LOH001, SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:30  INFO     Row 292 LOH001 (LOHEN LTD): sending D Band January 2027.xlsx as LOH001 January 2027.xlsx to Mark.Readyhough@lohen.co.uk
+12:42:31  INFO     Row 292 LOH001: Date Sent set to 10/12/2026.
+12:42:31  INFO     D Band January 2027.xlsx is still needed by SBY001, COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:31  INFO     Row 293 SBY001 (Spilsby Motor Spares Ltd): sending D Band January 2027.xlsx as SBY001 January 2027.xlsx to spilsbymotorsp@btconnect.com
+12:42:32  INFO     Row 293 SBY001: Date Sent set to 10/12/2026.
+12:42:32  INFO     D Band January 2027.xlsx is still needed by COB001, MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:32  INFO     Row 294 COB001 (COBRA MOTOR COMPONENTS): sending D Band January 2027.xlsx as COB001 January 2027.xlsx to kev@cobramotorcomponents.co.uk
+12:42:32  INFO     Row 294 COB001: Date Sent set to 10/12/2026.
+12:42:32  INFO     D Band January 2027.xlsx is still needed by MFS001, ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:32  INFO     Row 295 MFS001 (MOTOR FACTORS SCOTLAND LTD): sending D Band January 2027.xlsx as MFS001 January 2027.xlsx to motorfactorsscotland@gmail.com
+12:42:33  INFO     Row 295 MFS001: Date Sent set to 10/12/2026.
+12:42:33  INFO     D Band January 2027.xlsx is still needed by ABT005, KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:33  INFO     Row 296 ABT005 (A&S MOTOR FACTORS LTD (TITAN MOTOR FACTORS)): sending D Band January 2027.xlsx as ABT005 January 2027.xlsx to andy.n@titanweston.co.uk
+12:42:33  INFO     Row 296 ABT005: Date Sent set to 10/12/2026.
+12:42:33  INFO     D Band January 2027.xlsx is still needed by KCS001, DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:33  INFO     Row 299 KCS001 (KAPASI CAR SPARES): sending D Band January 2027.xlsx as KCS001 January 2027.xlsx to kcs@kapasi.me
+12:42:34  INFO     Row 299 KCS001: Date Sent set to 10/12/2026.
+12:42:34  INFO     D Band January 2027.xlsx is still needed by DBA001, TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:34  INFO     Row 301 DBA001 (DB AUTO CONSULTANCY LTD): sending D Band January 2027.xlsx as DBA001 January 2027.xlsx to dave@dbautoconsultancy.co.uk
+12:42:35  INFO     Row 301 DBA001: Date Sent set to 10/12/2026.
+12:42:35  INFO     D Band January 2027.xlsx is still needed by TVC001, ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:35  INFO     Row 302 TVC001 (TVC Parts): sending D Band January 2027.xlsx as TVC001 January 2027.xlsx to invoices@tvcparts.com
+12:42:35  INFO     Row 302 TVC001: Date Sent set to 10/12/2026.
+12:42:35  INFO     D Band January 2027.xlsx is still needed by ECP011, WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:35  INFO     Row 306 ECP011 (E CAR PARTS LTD): sending D Band January 2027.xlsx as ECP011 January 2027.xlsx to ndaldry@aol.com
+12:42:36  INFO     Row 306 ECP011: Date Sent set to 10/12/2026.
+12:42:36  INFO     D Band January 2027.xlsx is still needed by WMF001, BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:36  INFO     Row 307 WMF001 (WHOOPEE MOTOR FACTORS): sending D Band January 2027.xlsx as WMF001 January 2027.xlsx to whoopeemfactors@aol.com
+12:42:36  INFO     Row 307 WMF001: Date Sent set to 10/12/2026.
+12:42:36  INFO     D Band January 2027.xlsx is still needed by BEE001, AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:36  INFO     Row 309 BEE001 (BEESTON MOTOR SPARES LTD): sending D Band January 2027.xlsx as BEE001 January 2027.xlsx to q.bms@live.co.uk
+12:42:36  INFO     Row 309 BEE001: Date Sent set to 10/12/2026.
+12:42:36  INFO     D Band January 2027.xlsx is still needed by AUT017, FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:36  INFO     Row 310 AUT017 (AUTOCARE HALIFAX LTD): sending D Band January 2027.xlsx as AUT017 January 2027.xlsx to info@thepartstore.com
+12:42:37  INFO     Row 310 AUT017: Date Sent set to 10/12/2026.
+12:42:37  INFO     D Band January 2027.xlsx is still needed by FAL001, AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:37  INFO     Row 311 FAL001 (FOREIGN AUTOPARTS  LTD): sending D Band January 2027.xlsx as FAL001 January 2027.xlsx to sales@foreignautopartsltd.co.uk
+12:42:37  INFO     Row 311 FAL001: Date Sent set to 10/12/2026.
+12:42:37  INFO     D Band January 2027.xlsx is still needed by AUT021, GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:37  INFO     Row 313 AUT021 (AUTO REAL): sending D Band January 2027.xlsx as AUT021 January 2027.xlsx to support@autoreal.co.uk
+12:42:38  INFO     Row 313 AUT021: Date Sent set to 10/12/2026.
+12:42:38  INFO     D Band January 2027.xlsx is still needed by GT4001, JKA001, MAP003. Left it in Ready to send.
+12:42:38  INFO     Row 314 GT4001 (GT4 BURGESS HILL): sending D Band January 2027.xlsx as GT4001 January 2027.xlsx to accounts@gt4-play.co.uk
+12:42:38  INFO     Row 314 GT4001: Date Sent set to 10/12/2026.
+12:42:38  INFO     D Band January 2027.xlsx is still needed by JKA001, MAP003. Left it in Ready to send.
+12:42:38  INFO     Row 356 JKA001 (JK AUTOSPARES (LURGAN)): sending D Band January 2027.xlsx as JKA001 January 2027.xlsx to keith@jkautospares.co.uk
+12:42:38  INFO     Row 356 JKA001: Date Sent set to 10/12/2026.
+12:42:38  INFO     D Band January 2027.xlsx is still needed by MAP003. Left it in Ready to send.
+12:42:38  INFO     Row 358 MAP003 (MOBILE AUTOPARTS): sending D Band January 2027.xlsx as MAP003 January 2027.xlsx to andrewcarr990@btinternet.com
+12:42:39  INFO     Row 358 MAP003: Date Sent set to 10/12/2026.
+12:42:39  INFO     Moved D Band January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+12:42:39  INFO     Finished. Sent 92 email(s). Tracker rows stamped: 92.
+14:28:49  INFO     Found 45 row(s) with Ready = Y and no Date Sent.
+14:28:49  INFO     Sending from kwestfield@bgautomotive.co.uk.
+14:28:49  INFO     Row 165 BTP001 (BURTON POWER): sending BTP001 January 2027.xlsx as BTP001 January 2027.xlsx to accounts@burtonpower.com
+14:28:50  INFO     Row 165 BTP001: Date Sent set to 14/12/2026.
+14:28:50  INFO     Moved BTP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:50  INFO     Row 198 HAR003 (HARLAND COMPONENTS LTD): sending HAR003 January 2027.xlsx as HAR003 January 2027.xlsx to bob@harlandassociates.com
+14:28:51  INFO     Row 198 HAR003: Date Sent set to 14/12/2026.
+14:28:51  INFO     Moved HAR003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:51  INFO     Row 216 BOF001 (BOFI RACING LTD): sending BOF001 January 2027.xlsx as BOF001 January 2027.xlsx to accounts@bofiracing.co.uk
+14:28:51  INFO     Row 216 BOF001: Date Sent set to 14/12/2026.
+14:28:51  INFO     Moved BOF001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:51  INFO     Row 252 BPA002 (BRITISH PARTS): sending BPA002 January 2027.xlsx as BPA002 January 2027.xlsx to purchasing@britishparts.co.uk
+14:28:52  INFO     Row 252 BPA002: Date Sent set to 14/12/2026.
+14:28:52  INFO     Moved BPA002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:52  INFO     Row 253 VOS002 (VOSPERS PLYMOUTH): sending VOS002 January 2027.xlsx as VOS002 January 2027.xlsx to purchase.ledger@vospers.com
+14:28:53  INFO     Row 253 VOS002: Date Sent set to 14/12/2026.
+14:28:53  INFO     Moved VOS002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:53  INFO     Row 267 BSB001 (BSB AUTOPARTS LTD): sending BSB001 January 2027.xlsx as BSB001 January 2027.xlsx to peter@britishspares.co.uk
+14:28:53  INFO     Row 267 BSB001: Date Sent set to 14/12/2026.
+14:28:53  INFO     Moved BSB001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:53  INFO     Row 270 NEO001 (NEO BROTHERS LTD): sending NEO001 January 2027.xlsx as NEO001 January 2027.xlsx to nicholas@neobrothers.co.uk
+14:28:54  INFO     Row 270 NEO001: Date Sent set to 14/12/2026.
+14:28:54  INFO     Moved NEO001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:54  INFO     Row 272 PAN003 (ARROWOUTER LTD T/AS PANAF & CO): sending PAN003 January 2027.xlsx as PAN003 January 2027.xlsx to zishan@panaf.co.uk
+14:28:54  INFO     Row 272 PAN003: Date Sent set to 14/12/2026.
+14:28:54  INFO     Moved PAN003 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:54  INFO     Row 273 CDD001 (CLASSIC DRIVING DEVELOPMENT LTD): sending CDD001 January 2027.xlsx as CDD001 January 2027.xlsx to info@classicdrivingdevelopment.co.uk
+14:28:55  INFO     Row 273 CDD001: Date Sent set to 14/12/2026.
+14:28:55  INFO     Moved CDD001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:55  INFO     Row 274 MIT002 (MITZY BITZ): sending MIT002 January 2027.xlsx as MIT002 January 2027.xlsx to paul@mitzybitz.com
+14:28:55  INFO     Row 274 MIT002: Date Sent set to 14/12/2026.
+14:28:55  INFO     Moved MIT002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:55  INFO     Row 276 EPL002 (ELISEPARTS LTD): sending EPL002 January 2027.xlsx as EPL002 January 2027.xlsx to accounts@eliseparts.com
+14:28:55  INFO     Row 276 EPL002: Date Sent set to 14/12/2026.
+14:28:55  INFO     Moved EPL002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:55  INFO     Row 284 MSC001 (MINI SPARES CENTRE  LTD): sending MSC001 January 2027.xlsx as MSC001 January 2027.xlsx to Simon@minispares.com
+14:28:56  INFO     Row 284 MSC001: Date Sent set to 14/12/2026.
+14:28:56  INFO     Moved MSC001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:56  INFO     Row 285 RED001 (REDMANS ENGINE CENTRE LTD): sending RED001 January 2027.xlsx as RED001 January 2027.xlsx to info@redmansenginecentre.co.uk
+14:28:56  INFO     Row 285 RED001: Date Sent set to 14/12/2026.
+14:28:56  INFO     Moved RED001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:56  INFO     Row 290 XPAR00 (Motaclan Limited): sending XPAR00 January 2027.xlsx as XPAR00 January 2027.xlsx to Accounts.Payable@xpart.co.uk
+14:28:56  INFO     Row 290 XPAR00: Date Sent set to 14/12/2026.
+14:28:56  INFO     Moved XPAR00 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:56  INFO     Row 297 SNG001 (SNG Barret): sending SNG001 January 2027.xlsx as SNG001 January 2027.xlsx to david.adlington@sngbarratt.com
+14:28:57  INFO     Row 297 SNG001: Date Sent set to 14/12/2026.
+14:28:57  INFO     Moved SNG001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:57  INFO     Row 303 CRA001 (CRAFTED OVALS LTD): sending CRA001 January 2027.xlsx as CRA001 January 2027.xlsx to ben@craftedovals.co.uk
+14:28:57  INFO     Row 303 CRA001: Date Sent set to 14/12/2026.
+14:28:57  INFO     Moved CRA001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:57  INFO     Row 304 ICP001 (IMPORT CAR PARTS): sending ICP001 January 2027.xlsx as ICP001 January 2027.xlsx to lewis@importcarparts.co.uk
+14:28:57  INFO     Row 304 ICP001: Date Sent set to 14/12/2026.
+14:28:57  INFO     Moved ICP001 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:57  INFO     Row 312 CMS002 (CLASSIC & MODERN ENGINE SERVICES): sending CMS002 January 2027.xlsx as CMS002 January 2027.xlsx to cmesuk@gmail.com
+14:28:58  INFO     Row 312 CMS002: Date Sent set to 14/12/2026.
+14:28:58  INFO     Moved CMS002 January 2027.xlsx to /Volumes/Shared/Product Management/Pricing/Price Increase/2027/UK/Sent
+14:28:58  INFO     Row 319 MMF001 (MONSON MOTOR FACTORS LTD): sending D Band January 2027.xlsx as MMF001 January 2027.xlsx to jeremy@monsonmotorfactors.co.uk
+14:28:59  INFO     Row 319 MMF001: Date Sent set to 14/12/2026.
+14:28:59  INFO     D Band January 2027.xlsx is still needed by GDL001, WMF004, AWM001, CPW002, MAF001, WMS001, OCK001, EMP003, LAP001, IMX001, PIP001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:28:59  INFO     Row 321 WMF004 (WHISTON MOTOR FACTORS LTD): sending D Band January 2027.xlsx as WMF004 January 2027.xlsx to wmfltd@outlook.com
+14:29:00  INFO     Row 321 WMF004: Date Sent set to 14/12/2026.
+14:29:00  INFO     D Band January 2027.xlsx is still needed by GDL001, AWM001, CPW002, MAF001, WMS001, OCK001, EMP003, LAP001, IMX001, PIP001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:00  INFO     Row 323 AWM001 (AVON & WESSEX MOTOR FACTORS): sending D Band January 2027.xlsx as AWM001 January 2027.xlsx to awaccounts@btinternet.com
+14:29:00  INFO     Row 323 AWM001: Date Sent set to 14/12/2026.
+14:29:00  INFO     D Band January 2027.xlsx is still needed by GDL001, CPW002, MAF001, WMS001, OCK001, EMP003, LAP001, IMX001, PIP001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:00  INFO     Row 325 CPW002 (Garnock Distribution Limited): sending D Band January 2027.xlsx as CPW002 January 2027.xlsx to enquiries@carpartsstore.co.uk
+14:29:01  INFO     Row 325 CPW002: Date Sent set to 14/12/2026.
+14:29:01  INFO     D Band January 2027.xlsx is still needed by GDL001, MAF001, WMS001, OCK001, EMP003, LAP001, IMX001, PIP001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:01  INFO     Row 327 MAF001 (BATTEN, MOORE & PHILPOTT T/A MOTORAID5): sending D Band January 2027.xlsx as MAF001 January 2027.xlsx to sales@motoraid5.co.uk
+14:29:01  INFO     Row 327 MAF001: Date Sent set to 14/12/2026.
+14:29:01  INFO     D Band January 2027.xlsx is still needed by GDL001, WMS001, OCK001, EMP003, LAP001, IMX001, PIP001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:01  INFO     Row 332 WMS001 (WREXHAM MOTORING SUPPLIES): sending D Band January 2027.xlsx as WMS001 January 2027.xlsx to info@wrexham-motoring.co.uk
+14:29:02  INFO     Row 332 WMS001: Date Sent set to 14/12/2026.
+14:29:02  INFO     D Band January 2027.xlsx is still needed by GDL001, OCK001, EMP003, LAP001, IMX001, PIP001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:02  INFO     Row 333 OCK001 (ACREHILL LTD T/A OCKENDON MOTOR SPARES): sending D Band January 2027.xlsx as OCK001 January 2027.xlsx to accounts@motor-spares.co.uk
+14:29:02  INFO     Row 333 OCK001: Date Sent set to 14/12/2026.
+14:29:02  INFO     D Band January 2027.xlsx is still needed by GDL001, EMP003, LAP001, IMX001, PIP001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:02  INFO     Row 338 EMP003 (EXPRESS MOTOR PARTS LTD): sending D Band January 2027.xlsx as EMP003 January 2027.xlsx to EMP872@HOTMAIL.CO.UK
+14:29:03  INFO     Row 338 EMP003: Date Sent set to 14/12/2026.
+14:29:03  INFO     D Band January 2027.xlsx is still needed by GDL001, LAP001, IMX001, PIP001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:03  INFO     Row 343 LAP001 (LEICESTER AUTO PARTS LTD): sending D Band January 2027.xlsx as LAP001 January 2027.xlsx to sales@lapdirect.com
+14:29:03  INFO     Row 343 LAP001: Date Sent set to 14/12/2026.
+14:29:03  INFO     D Band January 2027.xlsx is still needed by GDL001, IMX001, PIP001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:03  INFO     Row 345 IMX001 (IMEXPART LIMITED): sending D Band January 2027.xlsx as IMX001 January 2027.xlsx to jimg@imexpart.com
+14:29:03  INFO     Row 345 IMX001: Date Sent set to 14/12/2026.
+14:29:04  INFO     D Band January 2027.xlsx is still needed by GDL001, PIP001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:04  INFO     Row 346 PIP001 (PIPER RS LTD): sending D Band January 2027.xlsx as PIP001 January 2027.xlsx to accounts@pipercams.co.uk
+14:29:04  INFO     Row 346 PIP001: Date Sent set to 14/12/2026.
+14:29:04  INFO     D Band January 2027.xlsx is still needed by GDL001, MAY001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:04  INFO     Row 347 MAY001 (MAYDAY AUTO SPARES LTD): sending D Band January 2027.xlsx as MAY001 January 2027.xlsx to deals4wheels@ntlworld.com
+14:29:05  INFO     Row 347 MAY001: Date Sent set to 14/12/2026.
+14:29:05  INFO     D Band January 2027.xlsx is still needed by GDL001, REC003, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:05  INFO     Row 348 REC003 (Reckless Auto Parts Ltd.): sending D Band January 2027.xlsx as REC003 January 2027.xlsx to reckless.clive@gmail.com
+14:29:05  INFO     Row 348 REC003: Date Sent set to 14/12/2026.
+14:29:05  INFO     D Band January 2027.xlsx is still needed by GDL001, AEM001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:05  INFO     Row 349 AEM001 (A&E MOTORSPORT (A&E ENTERPRISE GROUP LTD)): sending D Band January 2027.xlsx as AEM001 January 2027.xlsx to orders@aemotorsport.co.uk
+14:29:06  INFO     Row 349 AEM001: Date Sent set to 14/12/2026.
+14:29:06  INFO     D Band January 2027.xlsx is still needed by GDL001, LEM002, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:06  INFO     Row 350 LEM002 (LONG EATON MOTOR FACTORS): sending D Band January 2027.xlsx as LEM002 January 2027.xlsx to sakandar.johal@autowave.co.uk
+14:29:06  INFO     Row 350 LEM002: Date Sent set to 14/12/2026.
+14:29:06  INFO     D Band January 2027.xlsx is still needed by GDL001, BHP001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:06  INFO     Row 351 BHP001 (BRANDS HATCH PERFORMANCE): sending D Band January 2027.xlsx as BHP001 January 2027.xlsx to sales@shopbhp.com
+14:29:07  INFO     Row 351 BHP001: Date Sent set to 14/12/2026.
+14:29:07  INFO     D Band January 2027.xlsx is still needed by GDL001, CML003, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:07  INFO     Row 352 CML003 (CANNON MSA LTD): sending D Band January 2027.xlsx as CML003 January 2027.xlsx to sales@cannonsltd.co.uk
+14:29:07  INFO     Row 352 CML003: Date Sent set to 14/12/2026.
+14:29:07  INFO     D Band January 2027.xlsx is still needed by GDL001, MGO001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:07  INFO     Row 353 MGO001 (MGOC SPARES LTD): sending D Band January 2027.xlsx as MGO001 January 2027.xlsx to craig.mcewan@mgocspares.co.uk
+14:29:08  INFO     Row 353 MGO001: Date Sent set to 14/12/2026.
+14:29:08  INFO     D Band January 2027.xlsx is still needed by GDL001, MEV001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:08  INFO     Row 355 MEV001 (MEV SPARES): sending D Band January 2027.xlsx as MEV001 January 2027.xlsx to autojumblemaster@yahoo.co.uk
+14:29:08  INFO     Row 355 MEV001: Date Sent set to 14/12/2026.
+14:29:08  INFO     D Band January 2027.xlsx is still needed by GDL001, NIP003, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:08  INFO     Row 357 NIP003 (NIPPON AUTO SPARES LTD): sending D Band January 2027.xlsx as NIP003 January 2027.xlsx to matt@nipponautospares.com
+14:29:09  INFO     Row 357 NIP003: Date Sent set to 14/12/2026.
+14:29:09  INFO     D Band January 2027.xlsx is still needed by GDL001, MOS002, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:09  INFO     Row 360 MOS002 (MOSS EUROPE LTD): sending D Band January 2027.xlsx as MOS002 January 2027.xlsx to achaperlin@moss-europe.co.uk
+14:29:10  INFO     Row 360 MOS002: Date Sent set to 14/12/2026.
+14:29:10  INFO     D Band January 2027.xlsx is still needed by GDL001, ATZ004, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:10  INFO     Row 361 ATZ004 (A TO Z MOTOR SPARES WAKEFIELD): sending D Band January 2027.xlsx as ATZ004 January 2027.xlsx to taz@azcarparts.co.uk
+14:29:10  INFO     Row 361 ATZ004: Date Sent set to 14/12/2026.
+14:29:10  INFO     D Band January 2027.xlsx is still needed by GDL001, AAF001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:10  INFO     Row 362 AAF001 (ABC AUTO FACTORS LTD): sending D Band January 2027.xlsx as AAF001 January 2027.xlsx to Harminder@abcautofactors.co.uk
+14:29:11  INFO     Row 362 AAF001: Date Sent set to 14/12/2026.
+14:29:11  INFO     D Band January 2027.xlsx is still needed by GDL001, AMM001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:11  INFO     Row 363 AMM001 (ALLMAKE MOTOR PART LTD): sending D Band January 2027.xlsx as AMM001 January 2027.xlsx to sales@allmakemotorparts.com
+14:29:11  INFO     Row 363 AMM001: Date Sent set to 14/12/2026.
+14:29:11  INFO     D Band January 2027.xlsx is still needed by GDL001, ACL008, MID001, SMA002. Left it in Ready to send.
+14:29:11  INFO     Row 367 SMA002 (STOCKWELL MOTOR ACCESSORIES): sending D Band January 2027.xlsx as SMA002 January 2027.xlsx to accounts@stockwellmotors.com
+14:29:12  INFO     Row 367 SMA002: Date Sent set to 14/12/2026.
+14:29:12  INFO     D Band January 2027.xlsx is still needed by GDL001, ACL008, MID001. Left it in Ready to send.
+14:29:12  INFO     Finished. Sent 43 email(s). Tracker rows stamped: 43.
